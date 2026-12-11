@@ -1,0 +1,33 @@
+/* PokéVault — Noticias */
+#newsPage{padding:4px 2px 40px}
+.nw-wrap{max-width:1180px;margin:0 auto}
+.nw-head{position:relative;overflow:hidden;padding:30px clamp(20px,3vw,40px);border-radius:20px;border:1px solid rgba(140,200,255,.25);
+  background:linear-gradient(115deg,rgba(7,20,40,.92),rgba(20,24,56,.9)),url('../img/backgrounds/aurora-vault.png') center/cover;margin-bottom:22px}
+.nw-head h2{margin:0;font:800 clamp(26px,3.4vw,40px)/1.1 'Cinzel',serif;color:#f5f8ff}
+.nw-head h2 b{color:#72d9ef}
+.nw-head p{margin:8px 0 0;color:#b4c3d8;font-size:14px}
+.nw-meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:14px;font-size:12px;color:#8fb2d6}
+.nw-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.nw-chip{padding:7px 14px;border-radius:999px;border:1px solid rgba(140,200,255,.3);background:rgba(10,24,46,.7);color:#cfe3f8;font-size:13px;cursor:pointer}
+.nw-chip.on{background:linear-gradient(100deg,#1765a8,#514b9d);border-color:#80caff;color:#fff}
+.nw-chip i{font-style:normal;opacity:.7;margin-left:4px}
+.nw-sec{margin:0 0 34px}
+.nw-sec h3{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:20px;color:#f5f8ff}
+.nw-sec h3 small{font-size:12px;font-weight:600;color:#8fb2d6;background:rgba(120,180,255,.12);padding:3px 9px;border-radius:999px}
+.nw-sec.star h3{color:#fcd34d}
+.nw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.nw-card{display:flex;flex-direction:column;gap:10px;padding:16px 18px;border-radius:16px;text-decoration:none;color:#eaf2ff;
+  background:linear-gradient(145deg,rgba(14,28,54,.9),rgba(12,18,40,.9));border:1px solid rgba(120,180,240,.22);transition:transform .15s,border-color .15s}
+.nw-card:hover{transform:translateY(-3px);border-color:rgba(160,225,255,.65)}
+.nw-card.top{border-color:rgba(251,207,102,.45);background:linear-gradient(145deg,rgba(40,32,18,.55),rgba(14,18,40,.92))}
+.nw-top{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.6px;color:#8fb2d6}
+.nw-tag{padding:2px 8px;border-radius:999px;background:rgba(80,160,255,.16);color:#9fd0ff;font-weight:700}
+.nw-tag.t-lanzamiento{background:rgba(52,211,153,.16);color:#6ee7b7}
+.nw-tag.t-mercado{background:rgba(251,191,36,.16);color:#fcd34d}
+.nw-tag.t-torneos{background:rgba(244,114,182,.16);color:#f9a8d4}
+.nw-card h4{margin:0;font-size:16px;line-height:1.4;font-weight:700}
+.nw-src{margin-top:auto;font-size:12px;color:#7f9bbd;display:flex;justify-content:space-between;gap:8px}
+.nw-empty{padding:34px 24px;border-radius:18px;border:1px dashed rgba(140,200,255,.35);background:rgba(10,24,46,.55);color:#b4c3d8;line-height:1.7}
+.nw-empty b{color:#f5f8ff}
+.nw-empty code{background:rgba(255,255,255,.08);padding:2px 6px;border-radius:6px}
+@media(max-width:760px){.nw-grid{grid-template-columns:1fr}.nw-head{padding:22px 18px}}

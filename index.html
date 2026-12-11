@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080e1b">
+<title>PokeVault — Base de datos Pokémon TCG</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/market.css">
+<link rel="stylesheet" href="css/account.css">
+<link rel="stylesheet" href="css/trades.css">
+<link rel="stylesheet" href="css/news.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="appSidebar">
+ <button type="button" class="layout-toggle-btn sidebar-toggle" id="toggleSidebarBtn" title="Minimizar / expandir menú lateral" aria-label="Minimizar menú lateral">◀</button>
+ <div class="brand"><div class="brand-icon">🃏</div><h1>POKE<span>VAULT</span></h1><small>TCG COLLECTION & MARKET</small></div>
+ <div class="nav-label">EXPLORAR</div><nav class="nav">
+  <a class="active" href="#inicio" id="navHome"><span class="ico">▦</span>Inicio</a>
+  <a href="#noticias" id="navNews"><span class="ico">📰</span>Noticias</a>
+  <a href="#colecciones" id="navDatabase"><span class="ico">📦</span>Base de datos</a>
+  <a href="#colecciones" id="navSets"><span class="ico">🔥</span>Colecciones y sets</a>
+  <a href="#colecciones" id="navPopular"><span class="ico">↗</span>Más buscadas</a>
+ </nav>
+ <div class="nav-label">MI COLECCIÓN</div><nav class="nav">
+  <a href="#albumes" id="navAlbums"><span class="ico">▣</span>Mis álbumes</a>
+  <a href="#intercambios" id="navTrades"><span class="ico">⇄</span>Intercambios</a>
+ </nav>
+ <div class="nav-label">MERCADO</div><nav class="nav">
+  <a href="#mercado" id="navMarket"><span class="ico">⌁</span>Precios y mercado</a>
+ </nav>
+ <div class="nav-label">HERRAMIENTAS</div><nav class="nav"><a href="#colecciones" id="navFinder"><span class="ico">⌕</span>Buscador de cartas</a></nav>
+ <div class="profile" id="profileCard" role="button" tabindex="0" aria-label="Mi cuenta"><div class="avatar">⚡</div><div><b>Entrenador Pokémon</b><small>Tu colección empieza aquí</small></div></div>
+</aside>
+<main id="inicio">
+ <div class="topbar-restore-wrap hidden" id="topbarRestoreWrap">
+  <button type="button" class="topbar-restore-btn" id="restoreTopbarBtn" title="Mostrar barra superior">▼ Mostrar barra superior</button>
+ </div>
+ <header class="topbar" id="appTopbar">
+  <button type="button" class="layout-toggle-btn topbar-toggle" id="toggleTopbarBtn" title="Minimizar barra superior" aria-label="Minimizar barra superior">▲</button>
+  <div class="search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Busca Pokémon, carta, colección o número..."></div>
+  <div class="market-value" id="topbarMarketBox"><div class="market-value-top"><span>VALOR COLECCIÓN</span><button type="button" class="price-sync-pill" id="syncPricesBtn" title="Actualizar precios diarios de Cardmarket">● Hoy</button></div><strong id="topbarTotalValue">€0,00</strong></div>
+  <button type="button" class="account" id="accountBtn">👤 Iniciar sesión</button><button class="add" id="focusSearch">＋ Buscar carta</button>
+ </header>
+
+ <div id="homePage">
+  <section class="hv-hero" aria-label="Bienvenido a PokéVault">
+    <div class="home-hero-copy">
+      <h2 class="home-wordmark"><span>POKÉ</span><b>VAULT</b></h2>
+      <p class="home-slogan">Archivo privado de colección, progreso y cotización Pokémon TCG.</p>
+      <div class="home-hero-actions">
+        <a class="home-hero-cta" href="#colecciones" id="homeHeroExplore">Explorar colecciones <span>→</span></a>
+      </div>
+    </div>
+    <aside class="hv-quote" aria-label="Lema de PokéVault">
+      <span class="hv-quote-tag">✦ TU ARCHIVO POKÉMON TCG ✦</span>
+      <p class="hv-quote-main">Colecciona.<br>Completa.<br><em>Conserva.</em></p>
+      <span class="hv-quote-rule" aria-hidden="true"></span>
+      <p class="hv-quote-sub">Cada carta tiene su historia. Guarda la tuya.</p>
+      <span class="hv-quote-date" id="hvDate"></span>
+    </aside>
+  </section>
+
+  <section class="hv-tiles" aria-label="Accesos rápidos">
+    <a class="hv-tile hv-news" href="#noticias" id="homeTileNews" data-go="news">
+      <span class="hv-ico">📰</span>
+      <span class="hv-txt"><b>Noticias</b><small id="homeNewsSummary">Lo último del mundo Pokémon TCG</small></span>
+      <span class="hv-go" aria-hidden="true">→</span>
+    </a>
+    <a class="hv-tile hv-market" href="#mercado" id="homeTileMarket" data-go="market">
+      <span class="hv-ico">📈</span>
+      <span class="hv-txt"><b>Mercado</b><small>Precios y tendencias</small></span>
+      <span class="hv-go" aria-hidden="true">→</span>
+    </a>
+    <a class="hv-tile hv-albums" href="#albumes" id="homeTileAlbums" data-go="albums">
+      <span class="hv-ico">📚</span>
+      <span class="hv-txt"><b>Mis álbumes</b><small id="homeAlbumsSummary">Completitud y duplicados</small></span>
+      <span class="hv-go" aria-hidden="true">→</span>
+    </a>
+  </section>
+ </div>
+
+ <!-- SECCIÓN 1: COLECCIONES Y SETS (Catálogo visual puro) -->
+ <div id="databasePage" hidden>
+  <section class="collections-landing" id="collectionsLanding">
+   <div class="collections-hero">
+    <div class="orbital orb-left"></div><div class="orbital orb-right"></div>
+    <div class="hero-pokeball ball-left">◉</div><div class="hero-pokeball ball-right">◉</div>
+    <div class="collections-title">COLECCIONES</div>
+    <div class="collections-subtitle"><span>✧</span> EXPLORA TODAS LAS ERAS Y EXPANSIONES <span>✧</span></div>
+   </div>
+   <div class="era-sections-wrap" id="eraGrid">
+    <div class="loading"><div class="spinner"></div>Preparando las eras Pokémon…</div>
+   </div>
+  </section>
+
+  <section id="eraDetail" class="collections-landing" hidden>
+   <div class="collections-hero">
+    <div class="orbital orb-left"></div><div class="orbital orb-right"></div>
+    <div class="hero-pokeball ball-left">◉</div><div class="hero-pokeball ball-right">◉</div>
+    <button class="era-back" id="backEras">← Volver a Colecciones</button>
+    <div class="collections-title" id="eraTitle"></div>
+    <div class="collections-subtitle" id="eraSubtitle"></div>
+   </div>
+   <div class="era-tools">
+    <label class="era-search"><span>⌕</span><input id="eraSearch" type="search" placeholder="Buscar expansión..." autocomplete="off"></label>
+    <div class="sort-wrap"><button class="sort-btn" id="eraSortBtn" aria-label="Ordenar y filtrar" aria-haspopup="true">☰</button>
+     <div class="sort-menu" id="eraSortMenu" hidden>
+      <button data-sort="newest" class="on">Más reciente a menos reciente</button>
+      <button data-sort="oldest">Más antigua a más reciente</button>
+      <button data-sort="cards">Más cartas</button>
+      <button data-sort="az">A–Z</button>
+      <label class="sort-check"><input type="checkbox" id="eraSpecialOnly"> Solo sets especiales</label>
+     </div>
+    </div>
+   </div>
+   <div id="eraSetGrid" class="exp-grid"></div>
+  </section>
+
+  <section id="cardsSection" hidden>
+   <div class="cat-topbar">
+    <button class="back" id="backSets">← Volver a las expansiones</button>
+    <button class="add-album-btn" id="toggleAlbumSetBtn">＋ Añadir set a Mis álbumes</button>
+   </div>
+
+   <div class="set-cover" id="setCover">
+    <img class="set-cover-bg" id="setCoverBg" alt="">
+    <div class="set-cover-inner">
+     <div>
+      <div class="set-era-pill" id="selectedEraPill">✦ EXPANSIÓN POKÉMON TCG</div>
+      <div class="set-title-row">
+       <img id="selectedLogo" alt="">
+       <div>
+        <h2 id="selectedName"></h2>
+        <p id="selectedMeta"></p>
+       </div>
+      </div>
+     </div>
+     <div class="set-specs-box">
+      <div class="set-spec"><small>Código de set</small><b id="specCode">—</b></div>
+      <div class="set-spec"><small>Lanzamiento</small><b id="specDate">—</b></div>
+      <div class="set-spec"><small>Set Base</small><b id="specBase">—</b></div>
+      <div class="set-spec"><small>Ultra Raras / Secretas</small><b id="specSecret">—</b></div>
+     </div>
+    </div>
+   </div>
+
+   <div class="pg-filters panel">
+    <div class="pg-pills" id="catFilterPills">
+     <button class="pg-pill active" data-filter="all">Todas</button>
+     <button class="pg-pill" data-filter="base">Set Base</button>
+     <button class="pg-pill" data-filter="ultra">Ultra Raras / Secretas</button>
+    </div>
+    <div class="toolbar-row">
+     <input id="cardSearch" type="search" placeholder="Filtrar por nombre o número (ej. 001, Pikachu, ex)…">
+     <select id="cardSort">
+      <option value="number">Orden numérico (001→)</option>
+      <option value="az">Nombre A–Z</option>
+     </select>
+     <span class="hint" id="cardCount"></span>
+    </div>
+   </div>
+
+<div class="rarity-legend-bar" id="catRarityLegend" aria-label="Leyenda de rarezas"></div>
+
+   <div id="cardGrid" class="card-grid"></div>
+   <div id="cardPagination" class="pagination"></div>
+  </section>
+  <footer><span>Datos de expansiones y cartas: <a href="https://tcgdex.dev/" target="_blank" rel="noopener">TCGdex</a>. Imágenes y nombres pertenecen a sus respectivos titulares.</span><span>PokeVault · Colecciones</span></footer>
+ </div>
+
+ <!-- SECCIÓN 2: MIS ÁLBUMES (Guía para Jugadores ETB + Checklist) -->
+ <div id="albumsPage" hidden>
+  <section id="albumsShelfSection">
+   <div class="albums-hero">
+    <div>
+     <h2>MIS ÁLBUMES · GUÍAS PARA JUGADORES</h2>
+     <p>Abre cualquier colección en formato Guía para Jugadores (ETB) con su portada, índice y checklist visual.</p>
+    </div>
+    <div class="albums-kpis">
+     <div class="album-kpi"><small>Álbumes activos</small><strong id="kpiAlbumsCount">0</strong></div>
+     <div class="album-kpi"><small>Cartas conseguidas</small><strong id="kpiUniqueCards">0</strong></div>
+     <div class="album-kpi"><small>Copias totales</small><strong id="kpiTotalCopies">0</strong></div>
+    </div>
+   </div>
+
+   <div class="albums-quick-picker">
+    <label for="quickAlbumSelect">📖 Abrir Guía ETB de cualquier colección:</label>
+    <select id="quickAlbumSelect"><option value="">Selecciona una expansión…</option></select>
+    <button type="button" id="quickAlbumOpenBtn">Abrir Guía →</button>
+   </div>
+
+   <div id="albumsShelfContainer"></div>
+  </section>
+
+  <section id="albumBookletSection" hidden>
+   <div class="cat-topbar">
+    <button class="back" id="backAlbumsBtn">← Volver a Mis álbumes</button>
+    <div class="pg-view-toggle" role="tablist" aria-label="Modo de visualización del álbum">
+     <button class="pg-view-btn active" id="albViewBookletBtn" data-view="booklet">📖 Guía ETB (Portada + Visual)</button>
+     <button class="pg-view-btn" id="albViewCompactBtn" data-view="compact">📋 Checklist Compacta</button>
+     <button class="pg-view-btn" id="albViewGalleryBtn" data-view="gallery">🖼️ Galería Oscura</button>
+    </div>
+   </div>
+
+   <div class="set-cover" id="albCover">
+    <img class="set-cover-bg" id="albCoverBg" alt="">
+    <div class="set-cover-inner">
+     <div>
+      <div class="set-era-pill">✦ ELITE TRAINER BOX · GUÍA PARA JUGADORES</div>
+      <div class="set-title-row">
+       <img id="albSelectedLogo" alt="">
+       <div>
+        <h2 id="albSelectedName"></h2>
+        <p id="albSelectedMeta"></p>
+       </div>
+      </div>
+     </div>
+     <div class="pg-progress-box">
+      <div class="pg-progress-head">
+       <span>Progreso de la colección</span>
+       <strong id="pgProgressText">0 / 0 (0%)</strong>
+      </div>
+      <div class="pg-progress-bar"><i id="pgProgressBar" style="width:0%"></i></div>
+      <div class="pg-progress-sub">
+       <span id="pgNormalCount">Normal: 0</span>
+       <span id="pgReverseCount">Reverse Holo: 0</span>
+      </div>
+      <div class="pg-progress-val-row">
+       <span>💰 Valor estimado (Cardmarket)</span>
+       <strong id="pgAlbumValue">€0,00</strong>
+      </div>
+     </div>
+    </div>
+   </div>
+
+   <div class="etb-chapter-bar" id="etbChapterBar">
+    <div class="etb-chapter-tabs" id="etbChapterTabs">
+     <button type="button" class="etb-tab active" data-spread="0">📘 Portada</button>
+     <button type="button" class="etb-tab" data-spread="1">🃏 Páginas 4×4</button>
+    </div>
+    <div class="etb-spread-nav">
+     <button type="button" class="etb-nav-btn" id="etbPrevSpreadBtn">← Anterior</button>
+     <span class="etb-spread-indicator" id="etbSpreadIndicator">Portada</span>
+     <button type="button" class="etb-nav-btn" id="etbNextSpreadBtn">Siguiente →</button>
+    </div>
+   </div>
+
+   <div class="pg-filters panel">
+    <div class="pg-pills" id="albFilterPills">
+     <button class="pg-pill active" data-filter="all">Todas</button>
+     <button class="pg-pill" data-filter="base">Set Base</button>
+     <button class="pg-pill" data-filter="ultra">Ultra Raras / Secretas</button>
+     <button class="pg-pill" data-filter="owned">✓ Conseguidas</button>
+     <button class="pg-pill" data-filter="missing">Faltantes</button>
+    </div>
+    <div class="toolbar-row">
+     <input id="albCardSearch" type="search" placeholder="Filtrar por nombre o número en este álbum…">
+     <select id="albCardSort">
+      <option value="number">Orden Guía ETB (001→)</option>
+      <option value="az">Nombre A–Z</option>
+     </select>
+     <span class="hint" id="albCardCount"></span>
+    </div>
+   </div>
+
+   <div class="rarity-legend-bar" id="albRarityLegend" aria-label="Leyenda de rarezas"></div>
+
+   <div class="etb-booklet-stage">
+    <button type="button" class="etb-side-arrow prev" id="etbSidePrevBtn" aria-label="Página anterior" title="Página anterior">‹</button>
+    <div id="albCardGrid" class="pg-booklet-spread"></div>
+    <button type="button" class="etb-side-arrow next" id="etbSideNextBtn" aria-label="Página siguiente" title="Página siguiente">›</button>
+   </div>
+   <div id="albCardPagination" class="pagination"></div>
+  </section>
+  <footer><span>PokeVault · Guías para Jugadores ETB y seguimiento de colección</span><span>Progreso guardado en este dispositivo</span></footer>
+ </div>
+ <!-- SECCIÓN 3: PRECIOS Y MERCADO -->
+ <div id="tradesPage" hidden></div>
+ <div id="newsPage" hidden></div>
+<div id="marketPage" hidden>
+  <main class="mkt-container mkt-vault-theme">
+    <!-- CAPA ATMOSFÉRICA: CIELO ESTRELLADO + CARTAS REALES FLOTANTES -->
+    <div class="mkt-vault-backdrop" aria-hidden="true">
+      <div class="vault-stars-layer"></div>
+      <div class="vault-sparkles-layer">
+        <span class="v-star" style="top:18%;left:19%;animation-delay:0s">✦</span>
+        <span class="v-star" style="top:29%;left:26%;animation-delay:1.2s">•</span>
+        <span class="v-star" style="top:64%;left:17%;animation-delay:0.6s">✦</span>
+        <span class="v-star" style="top:44%;left:31%;animation-delay:2.1s">•</span>
+        <span class="v-star" style="top:21%;right:21%;animation-delay:0.8s">✦</span>
+        <span class="v-star" style="top:36%;right:28%;animation-delay:1.7s">•</span>
+        <span class="v-star" style="top:58%;right:19%;animation-delay:0.3s">✦</span>
+        <span class="v-star" style="top:72%;right:25%;animation-delay:2.4s">•</span>
+      </div>
+      <div class="vault-glow vault-glow-gold"></div>
+      <div class="vault-glow vault-glow-sapphire"></div>
+
+      <!-- Carta izquierda arriba: Charizard Base Set / 151 -->
+      <div class="vault-float-card vfc-left-top">
+        <img src="https://images.pokemontcg.io/base1/4.png" alt="" loading="lazy" onerror="this.parentElement.classList.add('vfc-fallback')" />
+      </div>
+
+      <!-- Carta izquierda medio: Reverso clásico Pokémon TCG -->
+      <div class="vault-float-card vfc-left-mid">
+        <div class="pkmn-card-back">
+          <div class="pcb-ring"></div>
+          <div class="pcb-ball"><span></span></div>
+          <div class="pcb-logo-top">POKÉMON</div>
+          <div class="pcb-logo-bot">POKÉMON</div>
+        </div>
+      </div>
+
+      <!-- Carta izquierda abajo: Blastoise / Rayquaza -->
+      <div class="vault-float-card vfc-left-bot">
+        <img src="https://images.pokemontcg.io/base1/2.png" alt="" loading="lazy" onerror="this.parentElement.classList.add('vfc-fallback')" />
+      </div>
+
+      <!-- Carta derecha arriba: Umbreon VMAX Alt Art -->
+      <div class="vault-float-card vfc-right-top">
+        <img src="https://images.pokemontcg.io/swsh7/215.png" alt="" loading="lazy" onerror="this.parentElement.classList.add('vfc-fallback')" />
+      </div>
+
+      <!-- Carta derecha medio: Reverso clásico Pokémon TCG -->
+      <div class="vault-float-card vfc-right-mid">
+        <div class="pkmn-card-back">
+          <div class="pcb-ring"></div>
+          <div class="pcb-ball"><span></span></div>
+          <div class="pcb-logo-top">POKÉMON</div>
+          <div class="pcb-logo-bot">POKÉMON</div>
+        </div>
+      </div>
+
+      <!-- Carta derecha abajo: Pikachu -->
+      <div class="vault-float-card vfc-right-bot">
+        <img src="https://images.pokemontcg.io/sv3pt5/173.png" alt="" loading="lazy" onerror="this.parentElement.classList.add('vfc-fallback')" />
+      </div>
+    </div>
+
+    <!-- CABECERA SUPERIOR COMPACTA -->
+    <header class="mkt-sleek-header">
+      <div class="mkt-vault-brand">
+        <div class="mvb-shield-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 42" width="32" height="38" fill="none">
+            <defs>
+              <linearGradient id="pvShieldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fde68a"/>
+                <stop offset="50%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#b45309"/>
+              </linearGradient>
+            </defs>
+            <path d="M18 1.5L33 7.5V19.5C33 29.8 26.6 37.2 18 40.5C9.4 37.2 3 29.8 3 19.5V7.5L18 1.5Z" fill="url(#pvShieldGrad)" stroke="#fef08a" stroke-width="1.2"/>
+            <rect x="12" y="10" width="12" height="17" rx="2" fill="#181207" fill-opacity="0.82" stroke="#fef3c7" stroke-width="1.1"/>
+            <circle cx="18" cy="18.5" r="2.2" fill="#fde047"/>
+          </svg>
+        </div>
+        <div>
+          <div class="mvb-name">POKÉVAULT</div>
+          <div class="mvb-sub">MARKET <span class="mvb-tag">COLLECTOR EDITION</span></div>
+        </div>
+      </div>
+
+      <div class="mkt-utility-right">
+        <div class="portfolio-pill portfolio-pill-clean" title="Valor total unificado (Álbumes + Cartera de Mercado)">
+          <span>Valor Colección:</span>
+          <strong id="portfolio-total">€0,00</strong>
+          <span id="portfolio-count" class="hidden">0</span>
+        </div>
+        <button class="btn-primary btn-satin-gold" onclick="mktOpenModal()">+ Añadir Referencia</button>
+      </div>
+    </header>
+
+    <!-- HERO ESCAPARATE MULTIMERCADO (ESTILO BÓVEDA DE COLECCIONISTA) -->
+    <section class="hero hero-clean hero-vault">
+      <div class="mkt-hero-branding">
+        <h1 class="mkt-hero-wordmark">POKÉVAULT <span>MARKET</span></h1>
+        <div class="mkt-live-pill">
+          <span class="live-pulse-dot"></span>
+          <span>Cotizaciones en EUR · Cardmarket &amp; TCGplayer · Catálogo de sellado orientativo</span>
+        </div>
+      </div>
+
+      <!-- Barra de búsqueda principal estilo Spotlight con cristal esmerilado -->
+      <div class="mkt-spotlight-wrap" id="mktSpotlightWrap">
+        <div class="search-box search-box-clean search-box-vault">
+          <span class="search-icon">⌕</span>
+          <input type="text" id="mktSearchInput" autocomplete="off"
+            placeholder="Charizard ex 199/165 · Cielos Evolutivos · ETB 151..."
+            onfocus="mktOpenSearchPopover()"
+            onkeydown="if(event.key==='Enter'){ mktCloseSearchPopover(); mktSearchGlobal(); }"
+            oninput="mktHandleSearchInput()" />
+          <button type="button" id="mktClearSearchBtn" class="clear-icon-btn hidden" title="Limpiar búsqueda" onclick="mktClearSearch()">✕</button>
+          <button type="button" class="btn-primary btn-search-clean" id="mktSearchBtn" onclick="mktCloseSearchPopover(); mktSearchGlobal();">Buscar</button>
+        </div>
+
+        <!-- Popover desplegable tipo Spotlight: Autocompletado inteligente + Historial + Sugerencias -->
+        <div id="mktSearchPopover" class="mkt-search-popover hidden">
+          <div id="mktPopoverAutocompleteWrap" class="mkt-pop-section hidden">
+            <div class="mkt-pop-title">✨ Quizás buscas...</div>
+            <div id="mktAutocompleteList" class="mkt-ac-list"></div>
+          </div>
+          <div id="mktPopoverHistoryWrap" class="mkt-pop-section hidden">
+            <div class="mkt-pop-title">🕒 Búsquedas recientes</div>
+            <div id="mktHistoryBar" class="mkt-pop-chips"></div>
+          </div>
+          <div id="mktPopoverPopularWrap" class="mkt-pop-section">
+            <div class="mkt-pop-title">⚡ Sugerencias populares</div>
+            <div class="mkt-pop-chips">
+              <button type="button" class="chip" onclick="mktQuickSearch('Charizard')">Charizard</button>
+              <button type="button" class="chip" onclick="mktQuickSearch('Umbreon Luna')">Umbreon Luna</button>
+              <button type="button" class="chip" onclick="mktQuickSearch('Pikachu')">Pikachu</button>
+              <button type="button" class="chip" onclick="mktQuickSearch('Mewtwo')">Mewtwo</button>
+              <button type="button" class="chip" onclick="mktQuickSearch('Gengar')">Gengar</button>
+              <button type="button" class="chip" onclick="mktQuickSearch('Booster Box')">Booster Boxes</button>
+              <button type="button" class="chip" onclick="mktQuickSearch('ETB')">ETBs</button>
+              <button type="button" class="chip" onclick="mktQuickSearch('PSA 10')">PSA 10</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aviso sutil de traducción bilingüe ES <-> EN (solo si aplica) -->
+      <div id="mktTranslationNotice" class="mkt-trans-notice hidden"></div>
+
+      <!-- Indicador informativo limpio de fuentes oficiales de cotización -->
+      <div class="mkt-sources-bar mkt-sources-info" aria-label="Fuentes oficiales de cotización">
+        <div class="mkt-source-statement">
+          <span class="mkt-live-dot"></span>
+          <span>Resultados y cotizaciones reales en EUR calculados en base a</span>
+          <strong class="mkt-src-tag">🇪🇺 Cardmarket</strong>
+          <span>y</span>
+          <strong class="mkt-src-tag">🇺🇸 TCGplayer</strong>
+        </div>
+      </div>
+
+      <!-- Toolbar única alineada al ancho completo de las tarjetas -->
+      <div class="mkt-toolbar">
+        <nav class="main-tabs main-tabs-clean" aria-label="Categorías principales">
+          <button class="tab-btn active" data-tab="all" onclick="mktSwitchTab('all')">Escaparate</button>
+          <button class="tab-btn" data-tab="singles" onclick="mktSwitchTab('singles')">Cartas Sueltas</button>
+          <button class="tab-btn" data-tab="sealed" onclick="mktSwitchTab('sealed')">Producto Sellado <span class="tab-count" id="sealed-count-badge">0</span></button>
+          <button class="tab-btn" data-tab="graded" onclick="mktSwitchTab('graded')">Gradeadas / Slabs <span class="tab-count" id="graded-count-badge">0</span></button>
+          <button class="tab-btn" data-tab="community" onclick="mktSwitchTab('community')">💬 Comunidad <span class="tab-count" id="community-count-badge">0</span></button>
+        </nav>
+
+        <div class="mkt-toolbar-filters">
+          <select id="mktPriceSelect" onchange="mktSetPriceFilter(this.value)" class="mkt-select-clean" title="Filtrar por rango de precio">
+            <option value="ALL">Precio: Todos</option>
+            <option value="UNDER15">Menos de 15 €</option>
+            <option value="15TO60">15 € – 60 €</option>
+            <option value="60TO200">60 € – 200 €</option>
+            <option value="OVER200">Más de 200 €</option>
+          </select>
+
+          <select id="mktGlobalSort" onchange="renderAll(); if(mktLiveState.pricedCards.length) mktRenderLiveCards();" class="mkt-select-clean" title="Ordenar resultados">
+            <option value="default">Orden: Destacados</option>
+            <option value="price-desc">Mayor precio</option>
+            <option value="price-asc">Menor precio</option>
+            <option value="change-desc">Mayor subida %</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <div id="mktActiveFilterBanner" class="active-filter-banner hidden">
+      <span id="mktFilterBannerText">Filtrando resultados...</span>
+      <button type="button" class="clear-search-btn" style="margin:0" onclick="mktClearSearch()">✕ Mostrar todo el catálogo</button>
+    </div>
+
+    <!-- RESULTADOS DE BÚSQUEDA EN VIVO EN TODA LA BASE DE DATOS TCGDEX + CARDMARKET -->
+    <div id="mktLiveResultsSection" class="hidden" style="margin-bottom:36px;">
+      <div class="section-header" style="margin-top:0;">
+        <div>
+          <h2 class="section-title" id="mktLiveResultsTitle">🌐 Resultados en toda la base de datos Pokémon TCG</h2>
+          <p class="section-subtitle" id="mktLiveResultsSub">Cotizaciones reales obtenidas de Cardmarket / TCGplayer en euros</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <select id="mktLiveSort" onchange="mktRenderLiveCards()" style="background:var(--bg-surface);border:1px solid var(--border);color:#fff;padding:7px 12px;border-radius:9px;font-size:12.5px;">
+            <option value="price-desc">Mayor precio primero</option>
+            <option value="price-asc">Menor precio primero</option>
+            <option value="newest">Más recientes primero</option>
+          </select>
+        </div>
+      </div>
+      <div id="mktLiveGrid" class="featured-grid"></div>
+      <div id="mktLiveLoadMoreWrap" style="text-align:center;margin-top:18px;" class="hidden">
+        <button type="button" class="btn-secondary" id="mktLiveLoadMoreBtn" onclick="mktLoadMoreLivePrices()">Cargar más cartas con precio ↓</button>
+      </div>
+    </div>
+
+    <!-- VISTA 1: ESCAPARATE DESTACADO (HOME) -->
+    <div id="view-all">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">⭐ Selección Icónica del Escaparate</h2>
+          <p class="section-subtitle">Cartas emblemáticas, cajas selladas y piezas certificadas con mayor liquidez</p>
+        </div>
+      </div>
+
+      <div class="featured-grid" id="featured-grid"></div>
+
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">📊 Radar Semanal (Top Movers)</h2>
+          <p class="section-subtitle">Variación de cotización media en los últimos 7 días en Cardmarket y TCGplayer</p>
+        </div>
+      </div>
+
+      <div class="movers-grid">
+        <div class="mover-panel">
+          <h4><span>🚀 Mayor revalorización (7d)</span> <span style="color:var(--green); font-size:12px;">Tendencia alcista</span></h4>
+          <div id="gainers-list"></div>
+        </div>
+        <div class="mover-panel">
+          <h4><span>📉 Correcciones y oportunidades (7d)</span> <span style="color:var(--red); font-size:12px;">Posible compra</span></h4>
+          <div id="losers-list"></div>
+        </div>
+      </div>
+
+      <div id="mktGrailsSection">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">💎 Joyas de Alta Gama (Grails de la Bóveda)</h2>
+            <p class="section-subtitle">Las piezas de mayor cotización y exclusividad del mercado actual</p>
+          </div>
+        </div>
+        <div class="featured-grid" id="grails-grid"></div>
+      </div>
+    </div>
+
+    <!-- VISTA 2: CARTAS GRADEADAS -->
+    <div id="view-graded" class="hidden">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🏆 Mercado &amp; Estimador de Cartas Gradeadas</h2>
+          <p class="section-subtitle">Consulta cualquier carta del catálogo (0 € y sin límites) o explora las referencias certificadas PSA, CGC y BGS</p>
+        </div>
+        <button type="button" class="mkt-est-badge-btn" onclick="mktOpenEstModal()" title="Haz clic para ver cómo se calcula la estimación intermedia">
+          <span class="mkt-est-dot"></span>
+          <span>Estimación Intermedia · ¿Cómo funciona?</span>
+          <span class="mkt-est-q">?</span>
+        </button>
+      </div>
+
+      <!-- Buscador ilimitado de cualquier carta para calcular valoración en Slab -->
+      <div class="mkt-slab-estimator-box">
+        <div class="mkt-slab-est-top">
+          <div class="mkt-slab-est-input-wrap">
+            <span class="mkt-slab-est-icon">🔍</span>
+            <input type="text" id="mktSlabSearchInput" placeholder="Calcula el valor en PSA 10 / CGC 10 / PSA 9 de cualquier carta (ej. Mew ex 232, Charizard Base Set, Lugia V...)" oninput="mktHandleSlabSearchInput()" onkeydown="if(event.key==='Enter'){event.preventDefault();mktSearchSlabEstimator();}" autocomplete="off" />
+            <button type="button" id="mktSlabClearBtn" class="search-clear-btn hidden" onclick="mktClearSlabSearch()" title="Limpiar">✕</button>
+            <button type="button" class="btn-primary btn-search-clean" onclick="mktSearchSlabEstimator()">Calcular Slab</button>
+          </div>
+        </div>
+        <div class="mkt-slab-est-meta">
+          <span>Base de cotización: <strong>Cardmarket EU + TCGplayer US (Raw)</strong></span>
+          <span>·</span>
+          <button type="button" class="mkt-inline-link-btn" onclick="mktOpenEstModal()">ℹ️ Por qué es una Estimación Intermedia</button>
+        </div>
+      </div>
+
+      <!-- Resultados dinámicos del Estimador Intermedio para la carta buscada -->
+      <div id="mktSlabEstResults" class="hidden" style="margin-bottom: 34px;"></div>
+
+      <div class="section-header" style="margin-top: 8px;">
+        <div>
+          <h3 class="section-title" style="font-size: 17px;">🏛️ Referencias Certificadas de la Bóveda</h3>
+          <p class="section-subtitle">Comparativa directa de valor Raw frente a slabs icónicos con multiplicador histórico</p>
+        </div>
+      </div>
+
+      <div class="graded-controls">
+        <div class="filter-group">
+          <span class="filter-label">Certificadora:</span>
+          <button class="chip active" onclick="mktSetGraderFilter('ALL', this)">Todas</button>
+          <button class="chip" onclick="mktSetGraderFilter('PSA', this)">PSA</button>
+          <button class="chip" onclick="mktSetGraderFilter('CGC', this)">CGC</button>
+          <button class="chip" onclick="mktSetGraderFilter('BGS', this)">BGS</button>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Nota:</span>
+          <button class="chip active" onclick="mktSetGradeFilter('ALL', this)">Todas</button>
+          <button class="chip" onclick="mktSetGradeFilter('10', this)">Nota 10 (Gem Mint / Pristine)</button>
+          <button class="chip" onclick="mktSetGradeFilter('9', this)">Nota 9 (Mint)</button>
+        </div>
+      </div>
+
+      <div class="featured-grid" id="graded-grid"></div>
+    </div>
+
+    <!-- VISTA 3: PRODUCTO SELLADO -->
+    <div id="view-sealed" class="hidden">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">📦 Producto Sellado (Booster Boxes, ETB, UPC, Tins, Blisters)</h2>
+          <p class="section-subtitle">Seguimiento de precio oficial PVP frente a cotización secundaria y coste por sobre</p>
+        </div>
+      </div>
+
+      <div class="graded-controls">
+        <div class="filter-group">
+          <span class="filter-label">Formato:</span>
+          <button class="chip active" onclick="mktSetSealedFilter('ALL', this)">Todos</button>
+          <button class="chip" onclick="mktSetSealedFilter('BOX', this)">Booster Boxes (36 sobres)</button>
+          <button class="chip" onclick="mktSetSealedFilter('ETB', this)">Elite Trainer Box (ETB)</button>
+          <button class="chip" onclick="mktSetSealedFilter('UPC', this)">Ultra-Premium (UPC)</button>
+          <button class="chip" onclick="mktSetSealedFilter('BUNDLE', this)">Booster Bundles / Tins / Blisters</button>
+        </div>
+      </div>
+
+      <div class="featured-grid" id="sealed-grid"></div>
+    </div>
+
+    <!-- VISTA 5: COMUNIDAD (anuncios de intercambio) -->
+    <div id="view-community" class="hidden"></div>
+
+    <!-- VISTA 4: CARTAS SUELTAS -->
+    <div id="view-singles" class="hidden">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🃏 Cotizaciones de Cartas Sueltas</h2>
+          <p class="section-subtitle">Explora el catálogo completo por expansión o busca cualquier carta de Pokémon TCG</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <select id="mktSinglesSetSelect" onchange="mktLoadSinglesBySet(this.value)" style="background:var(--bg-surface);border:1px solid var(--border);color:#fff;padding:8px 12px;border-radius:9px;font-size:13px;max-width:280px;">
+            <option value="FEATURED">⭐ Selección Destacada (Multi-Era)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Carta</th>
+              <th>Expansión</th>
+              <th>Cardmarket (EU)</th>
+              <th>TCGplayer (US)</th>
+              <th>2ª Mano (Est.)</th>
+              <th>Var. 7d</th>
+              <th>Colección</th>
+              <th>Comparar Ofertas</th>
+            </tr>
+          </thead>
+          <tbody id="singles-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+
+  <!-- MODAL INTERACTIVO DE GRÁFICO HISTÓRICO POR RANGO TEMPORAL -->
+  <div id="mktChartModal" class="mkt-modal-backdrop hidden" onclick="if(event.target===this) mktCloseChartModal()">
+    <div class="mkt-modal mkt-chart-modal">
+      <div class="mkt-chart-head">
+        <div class="mkt-chart-item-meta">
+          <div class="mkt-chart-thumb" id="mktChartThumb"></div>
+          <div>
+            <div class="mkt-chart-badges">
+              <span class="mkt-chart-cat-badge" id="mktChartCatBadge">PRODUCTO SELLADO</span>
+              <span class="mkt-chart-set" id="mktChartSet">Set</span>
+            </div>
+            <h3 id="mktChartTitle">Título del producto</h3>
+          </div>
+        </div>
+        <button type="button" class="mkt-modal-close-x" onclick="mktCloseChartModal()" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="mkt-chart-price-bar">
+        <div class="mkt-chart-live-price">
+          <span class="mkt-chart-price-label">Cotización actual</span>
+          <div class="mkt-chart-price-row">
+            <strong id="mktChartPriceNow">€0,00</strong>
+            <span class="trend-badge trend-up" id="mktChartPeriodBadge">+0.0%</span>
+          </div>
+          <span class="mkt-chart-hover-readout" id="mktChartHoverReadout">Pasa el cursor sobre la gráfica para ver fecha y precio exactos</span>
+        </div>
+
+        <div class="mkt-chart-ranges" id="mktChartRangeBtns">
+          <button type="button" class="mkt-range-btn" data-range="7D" onclick="mktSwitchChartRange('7D')">7D</button>
+          <button type="button" class="mkt-range-btn active" data-range="1M" onclick="mktSwitchChartRange('1M')">1M</button>
+          <button type="button" class="mkt-range-btn" data-range="3M" onclick="mktSwitchChartRange('3M')">3M</button>
+          <button type="button" class="mkt-range-btn" data-range="1A" onclick="mktSwitchChartRange('1A')">1A</button>
+          <button type="button" class="mkt-range-btn" data-range="TODO" onclick="mktSwitchChartRange('TODO')">TODO</button>
+        </div>
+      </div>
+
+      <div class="mkt-chart-canvas-wrap" id="mktChartCanvasWrap"></div>
+
+      <div class="mkt-chart-kpis" id="mktChartKpis"></div>
+
+      <div class="mkt-chart-footer">
+        <div class="mkt-chart-stores" id="mktChartStores"></div>
+        <div class="mkt-chart-actions" id="mktChartActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL EXPLICATIVO: ESTIMACIÓN INTERMEDIA DE CARTAS GRADEADAS -->
+  <div id="mktEstInfoModal" class="mkt-modal-backdrop hidden" onclick="if(event.target===this) mktCloseEstModal()">
+    <div class="mkt-modal mkt-est-modal">
+      <div class="mkt-est-modal-head">
+        <div>
+          <span class="mkt-est-pill-tag">Transparencia de Mercado · 0 € Sin Límites</span>
+          <h3>¿Por qué aparece como «Estimación Intermedia»?</h3>
+        </div>
+        <button type="button" class="mkt-modal-close-x" onclick="mktCloseEstModal()" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="mkt-est-modal-body">
+        <p>
+          Las APIs abiertas de <strong>Cardmarket</strong> y <strong>TCGplayer</strong> (que usamos para ofrecerte cotizaciones reales de más de 18.000 cartas sin límites ni registros) publican únicamente el precio oficial de la carta <strong>sin gradear (Raw)</strong>, pero <strong>no indexan cotizaciones por nota de certificación</strong> (PSA 10, CGC 10 o BGS 9.5).
+        </p>
+
+        <div class="mkt-est-highlight-box">
+          <strong>📐 Cómo calculamos este valor intermedio calibrado:</strong>
+          <ul>
+            <li><strong>1. Base de cotización real:</strong> Partimos de la cotización real <em>Raw</em> en euros cruzando Cardmarket EU y TCGplayer US.</li>
+            <li><strong>2. Detección automática de Era (Vintage vs. Moderna):</strong> Las colecciones clásicas (Base Set, Neo, EX, XY) tienen poblaciones muy escasas en nota 10 y multiplican su valor entre <strong>10× y 20×</strong>, mientras que las cartas modernas con alta población multiplican entre <strong>2,2× y 3,4×</strong>.</li>
+            <li><strong>3. Suelo real por coste de gradeo:</strong> En cartas económicas (&lt; 20 € Raw), el cálculo aplica el coste mínimo real de certificación y envío para evitar valoraciones irreales.</li>
+          </ul>
+        </div>
+
+        <p style="margin-bottom:0;">
+          Como cada slab depende de su <em>Pop Report</em> y centrado, cada resultado incluye botones directos a <strong>ventas cerradas reales en eBay Sold</strong> y <strong>Cardmarket</strong> para que contrastes el cierre exacto en un clic.
+        </p>
+      </div>
+
+      <div class="modal-actions" style="margin-top:18px;">
+        <button type="button" class="btn-primary" onclick="mktCloseEstModal()">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL AÑADIR REFERENCIA -->
+  <div id="mktAddModal" class="mkt-modal-backdrop hidden">
+    <div class="mkt-modal">
+      <h3>+ Añadir artículo al radar</h3>
+      <div class="form-group">
+        <label>Nombre del artículo o carta</label>
+        <input type="text" id="newTitle" placeholder="Ej. Lugia V Alt Art" />
+      </div>
+      <div class="form-group">
+        <label>Categoría</label>
+        <select id="newType">
+          <option value="graded">Carta Gradeada</option>
+          <option value="sealed">Producto Sellado</option>
+          <option value="single">Carta Suelta</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Expansión / Detalle (ej. PSA 10 · Silver Tempest)</label>
+        <input type="text" id="newSet" placeholder="Silver Tempest" />
+      </div>
+      <div class="form-group">
+        <label>Precio de mercado (€)</label>
+        <input type="number" id="newPrice" step="0.01" placeholder="240.00" />
+      </div>
+      <div class="modal-actions">
+        <button class="btn-secondary" onclick="mktCloseModal()">Cancelar</button>
+        <button class="btn-primary" onclick="mktAddNewItem()">Guardar en mercado</button>
+      </div>
+    </div>
+  </div>
+ </div></main>
+</div>
+
+<div class="modal" id="cardModal"  role="dialog" aria-modal="true" aria-label="Detalles de carta"><div class="modal-box"><button class="close" id="closeModal">✕</button><div id="modalContent"></div></div></div>
+
+<script src="js/img-fallback.js"></script>
+<script src="js/news.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/config.js"></script>
+<script src="js/vendor/supabase.js"></script>
+<script src="js/cloud.js"></script>
+<script src="js/state.js"></script>
+<script src="js/data-eras.js"></script>
+<script src="js/data-market.js"></script>
+<script src="js/collections.js"></script>
+<script src="js/albums.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/market.js"></script>
+<script src="js/app.js"></script>
+<script src="js/account-ui.js"></script>
+<script src="js/trades.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* PokéVault — portada: una sola escena (paisaje continuo), lema y tres accesos. */
+body.home-mode #homePage{
+  position:relative!important;isolation:isolate;display:flex!important;flex-direction:column!important;
+  gap:0!important;padding:0!important;overflow:hidden!important;
+  border:1px solid rgba(152,216,255,.22);border-radius:20px;box-shadow:0 18px 42px rgba(0,0,0,.38);
+}
+/* Un único paisaje detrás de todo: sin cortes entre hero y recuadros */
+body.home-mode #homePage::before{inset:0!important;border-radius:0!important;
+  background-image:linear-gradient(180deg,rgba(4,10,24,.12) 0%,rgba(4,11,26,.2) 55%,rgba(3,9,22,.5) 100%),url('../img/backgrounds/aurora-vault.png')!important;
+  background-size:cover!important;background-position:center center!important}
+
+.hv-hero{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(250px,.9fr);align-items:center;gap:28px;
+  padding:calc(clamp(22px,4vh,46px) + 6.4vh) clamp(24px,3.6vw,56px) clamp(8px,1.5vh,16px);background:none;border:0;box-shadow:none}
+.hv-hero .home-hero-copy{grid-column:1;text-align:left;max-width:680px}
+
+/* Recuadro del lema */
+.hv-quote{justify-self:end;width:min(100%,380px);padding:22px 26px 20px;border-radius:18px;text-align:center;
+  background:linear-gradient(160deg,rgba(10,24,48,.55),rgba(14,18,44,.45));
+  border:1px solid rgba(251,207,102,.38);box-shadow:0 14px 40px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.12);
+  backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2)}
+.hv-quote-tag{display:block;font-size:10px;font-weight:800;letter-spacing:3px;color:#fcd34d}
+.hv-quote-main{margin:14px 0 0;font:800 clamp(24px,2.7vw,36px)/1.15 'Cinzel',serif;color:#f5f8ff;text-shadow:0 4px 22px rgba(0,0,0,.55)}
+.hv-quote-main em{font-style:normal;background:linear-gradient(100deg,#fde68a,#f59e0b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hv-quote-rule{display:block;width:64px;height:2px;margin:14px auto 12px;background:linear-gradient(90deg,transparent,#fcd34d,transparent)}
+.hv-quote-sub{margin:0;font-size:13px;line-height:1.5;color:#c6d6ea}
+.hv-quote-date{display:block;margin-top:12px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#8fb2d6}
+
+/* Tres accesos */
+.hv-tiles{flex:0 0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 clamp(16px,2.4vw,30px) clamp(48px,9vh,96px)}
+.hv-tile{position:relative;display:flex;align-items:center;gap:14px;padding:18px 20px;min-height:84px;border-radius:16px;text-decoration:none;color:#eaf2ff;
+  background:linear-gradient(135deg,rgba(9,22,44,.55),rgba(9,16,38,.42));border:1px solid rgba(140,200,255,.28);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 28px rgba(0,0,0,.28);
+  transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.hv-tile:hover,.hv-tile:focus-visible{transform:translateY(-3px);border-color:rgba(160,225,255,.7);background:linear-gradient(135deg,rgba(14,34,66,.7),rgba(14,24,54,.55));outline:0}
+.hv-ico{flex:0 0 46px;height:46px;display:grid;place-items:center;font-size:22px;border-radius:13px;background:rgba(80,160,255,.18);border:1px solid rgba(120,190,255,.4)}
+.hv-market .hv-ico{background:rgba(52,211,153,.16);border-color:rgba(80,230,180,.45)}
+.hv-albums .hv-ico{background:rgba(167,139,250,.18);border-color:rgba(190,160,255,.5)}
+.hv-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.hv-txt b{font-size:17px;letter-spacing:.3px}
+.hv-txt small{font-size:12px;color:#a9bdd6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-go{font-size:22px;color:#7dd3fc;transition:transform .18s ease}
+.hv-tile:hover .hv-go{transform:translateX(4px)}
+
+@media(max-width:760px){
+  body.home-mode #homePage{overflow-y:auto!important;border-radius:14px}
+  .hv-hero{grid-template-columns:1fr;gap:16px;padding:22px 16px 8px}
+  .hv-hero .home-hero-copy{text-align:center}
+  .hv-hero .home-hero-actions,.hv-hero .home-wordmark{justify-content:center}
+  .hv-quote{justify-self:stretch;width:auto;padding:16px 18px}
+  .hv-tiles{grid-template-columns:1fr;gap:10px;padding:0 12px 18px}
+  .hv-tile{padding:14px 16px;min-height:72px}
+}
+
+/* Título: mismos colores que antes (el nuevo contenedor ya no es .home-hero) */
+.hv-hero .home-wordmark span{color:#f5f8ff}
+.hv-hero .home-wordmark b{color:#72d9ef;text-shadow:0 5px 25px rgba(0,0,0,.45)}
+.hv-hero .home-wordmark{text-shadow:0 5px 25px rgba(0,0,0,.55)}
