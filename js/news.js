@@ -38,16 +38,24 @@
     if (s < 86400) return 'hace ' + Math.round(s / 3600) + ' h';
     var d = Math.round(s / 86400); return d === 1 ? 'ayer' : 'hace ' + d + ' d';
   }
-  function card(n, top) {
+  var ICON = { lanzamiento: '🆕', mercado: '💶', torneos: '🏆', general: '📰' };
+  function safeImg(u) { return /^https:\/\//i.test(u || '') ? u : ''; }
+  function card(n, top, big) {
     var tag = TAGS[n.categoria] ? n.categoria : 'general';
-    return '<a class="nw-card' + (top ? ' top' : '') + '" href="' + esc(n.enlace) + '" target="_blank" rel="noopener noreferrer">' +
-      '<div class="nw-top"><span class="nw-tag t-' + tag + '">' + TAGS[tag] + '</span><span>' + ago(n.fecha) + '</span></div>' +
-      '<h4>' + esc(n.titulo) + '</h4>' +
-      '<div class="nw-src"><span>' + esc(n.fuente || '') + '</span><span>Leer ↗</span></div></a>';
+    var img = safeImg(n.imagen);
+    var logo = n.dominio ? 'https://www.google.com/s2/favicons?sz=64&domain=' + encodeURIComponent(n.dominio) : '';
+    var banner = '<div class="nw-banner b-' + tag + (img ? ' has-img' : '') + '">' +
+      (img ? '<img class="nw-photo" src="' + esc(img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var b=this.parentNode;b.classList.remove(\'has-img\');this.remove()">' : '') +
+      '<span class="nw-bigico">' + ICON[tag] + '</span>' +
+      '<span class="nw-tag t-' + tag + '">' + TAGS[tag] + '</span><span class="nw-time">' + ago(n.fecha) + '</span></div>';
+    return '<a class="nw-card' + (top ? ' top' : '') + (big ? ' big' : '') + '" href="' + esc(n.enlace) + '" target="_blank" rel="noopener noreferrer">' + banner +
+      '<div class="nw-body"><h4>' + esc(n.titulo) + '</h4>' +
+      '<div class="nw-src"><span class="nw-from">' + (logo ? '<img src="' + esc(logo) + '" alt="" width="18" height="18" loading="lazy" onerror="this.remove()">' : '') + esc(n.fuente || '') + '</span><span class="nw-read">Leer ↗</span></div></div></a>';
   }
   function section(cls, title, sub, list) {
     if (!list.length) return '';
-    return '<section class="nw-sec ' + cls + '"><h3>' + title + ' <small>' + sub + '</small></h3><div class="nw-grid">' + list.map(function (n) { return card(n, cls === 'star'); }).join('') + '</div></section>';
+    return '<section class="nw-sec ' + cls + '"><h3>' + title + ' <small>' + sub + '</small></h3><div class="nw-grid">' +
+      list.map(function (n, i) { return card(n, cls === 'star', i === 0 && list.length > 2); }).join('') + '</div></section>';
   }
   function render(el) {
     var items = data.items, b = buckets(items);

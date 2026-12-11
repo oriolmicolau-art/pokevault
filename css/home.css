@@ -55,3 +55,15 @@ body.home-mode #homePage::before{inset:0!important;border-radius:0!important;
 .hv-hero .home-wordmark span{color:#f5f8ff}
 .hv-hero .home-wordmark b{color:#72d9ef;text-shadow:0 5px 25px rgba(0,0,0,.45)}
 .hv-hero .home-wordmark{text-shadow:0 5px 25px rgba(0,0,0,.55)}
+
+/* Menú lateral: con scroll propio para que ninguna opción quede fuera de pantalla */
+@media(min-width:761px){
+  .sidebar,body.home-mode .sidebar{overflow-y:auto!important;overflow-x:hidden!important;scrollbar-width:thin;scrollbar-color:#2c4a6b transparent}
+  .sidebar::-webkit-scrollbar{width:6px}
+  .sidebar::-webkit-scrollbar-thumb{background:#2c4a6b;border-radius:6px}
+  .sidebar .profile{margin-top:auto;flex:0 0 auto}
+}
+@media(min-width:761px) and (max-height:860px){
+  .sidebar .nav a{padding-top:9px;padding-bottom:9px}
+  .sidebar .nav-label{margin-top:10px}
+}

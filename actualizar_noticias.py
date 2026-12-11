@@ -13,6 +13,7 @@ Solo guarda título, enlace, fuente y fecha (no copia el texto de los artículos
 Se ejecuta solo con .github/workflows/noticias.yml.
 """
 import json, os, re, sys, unicodedata, urllib.request
+from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -71,8 +72,29 @@ def items_from(root):
         if " - " in titulo:                       # Google News: «Titular - Medio»
             t, _, m = titulo.rpartition(" - ")
             titulo, fuente = t.strip(), fuente or m.strip()
+        src = it.find("source")
+        dominio = urlparse(src.get("url", "")).netloc.replace("www.", "") if src is not None else ""
+        imagen = ""
+        for el in it.iter():                          # media:content / media:thumbnail / enclosure
+            tag = el.tag.split("}")[-1].lower() if isinstance(el.tag, str) else ""
+            u = el.get("url", "")
+            if tag in ("content", "thumbnail", "enclosure") and u.startswith("http") and (tag != "enclosure" or "image" in el.get("type", "image")):
+                imagen = u; break
         if titulo and enlace.startswith("http") and fecha:
-            yield {"titulo": titulo, "enlace": enlace, "fuente": fuente or "—", "fecha": fecha}
+            yield {"titulo": titulo, "enlace": enlace, "fuente": fuente or "—", "fecha": fecha, "dominio": dominio, "imagen": imagen}
+
+def og_image(url):
+    """Foto de portada (og:image) de un artículo. Los enlaces de Google News no se pueden resolver."""
+    if "news.google.com" in url: return ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 PokeVault-news/1.0"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            html = r.read(200000).decode("utf-8", "ignore")
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html)
+        return m.group(1) if m and m.group(1).startswith("http") else ""
+    except Exception:
+        return ""
 
 def clasifica(titulo):
     n = norm(titulo)
@@ -113,6 +135,14 @@ def main():
         n["_kw"], n["puntuacion"] = puntua(n["titulo"], n["_f"], ahora)
         unicas.append(n)
     unicas = unicas[:MAX_ITEMS]
+    previas = {n.get("enlace"): n for n in previo}
+    pedidas = 0
+    for n in unicas:                                # completa dominio/imagen reutilizando lo ya guardado
+        ant = previas.get(n["enlace"], {})
+        n["dominio"] = n.get("dominio") or ant.get("dominio", "")
+        n["imagen"] = n.get("imagen") or ant.get("imagen", "")
+        if not n["imagen"] and pedidas < 25 and "news.google.com" not in n["enlace"]:
+            n["imagen"] = og_image(n["enlace"]); pedidas += 1
     top = {id(n) for n in sorted(unicas, key=lambda x: x["puntuacion"], reverse=True)[:N_DESTACADAS] if n["_kw"] >= 3}
     for n in unicas:
         n["destacada"] = id(n) in top
