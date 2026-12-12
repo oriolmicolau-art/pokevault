@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-11T19:08:48.177357+00:00",
+ "updated": "2026-12-12T07:20:11.595624+00:00",
  "items": [
+  {
+   "titulo": "El fenómeno de los robos de colecciones de miles de euros de cartas Pokémon, en 'ElCaso Exprés'",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUw1eThBeEN0Ym5sMHY3cHZLZ2sxRU8yTm5WZklUWUw1bkY4Q2pZT24tNUNoQ0JXX2s2RVZkV2loUHNQX2l6R1lpeDVSWFBYN21feE5INFRzSlg4NHU5d1hjb3JLelFwRWM5ZDdWa1FZbEJqOTVnYTRQOUNKRTRiX09Td0dLOU5kdHEzS2tUcFgwcEQySDlDZEF0TGRzUzhfMG9LRnBDNGlOU1JlOUNYSGJUemVOc2E2ZXNpYVVXbnBtTnc?oc=5",
+   "fuente": "El Caso",
+   "fecha": "2026-12-12T04:30:00+00:00",
+   "dominio": "elcaso.elnacional.cat",
+   "imagen": "",
+   "categoria": "lanzamiento",
+   "puntuacion": 3.0,
+   "destacada": false
+  },
+  {
+   "titulo": "5 Most Valuable Pikachu Pokémon Cards Released in 2026, Ranked by Price",
+   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yTEh5cmYzSjBLRm1mcWJKemxYMUpoOEZlNTRNX045NzVwZWR6T1VXN3JSZGVXcDhlZlB4bnBSdFFzR3V3UTVBVjVacVZWcnlJd0wwdi1hODZsX29ENjUxSmh6RDZFNzd0S3k3Z3lhdHYyVVd5TVVv?oc=5",
+   "fuente": "Comic Book Resources",
+   "fecha": "2026-12-12T02:25:00+00:00",
+   "dominio": "cbr.com",
+   "imagen": "",
+   "categoria": "lanzamiento",
+   "puntuacion": 6.0,
+   "destacada": false
+  },
+  {
+   "titulo": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnlFcEpCRFNHNW5MMWVBbW1reWhjQ0U4ZUFlSGUxWjRIdXR2M3o2X3FzQ2dtYUx0V1Z6clJ1N0Z3Yk9XemJTZEx3dVJETk5BREx1cXhhRFVvVE0tUGlpc0xSNFEzQUtTYU5QZDBnWWNCdC1MREo2QnVmZ1hGcFNHRU5hVFVlbjl6dFFJbjEycFZscDRUMlNwbTI1SVJCUQ?oc=5",
+   "fuente": "Mashable",
+   "fecha": "2026-12-12T02:03:55+00:00",
+   "dominio": "mashable.com",
+   "imagen": "",
+   "categoria": "mercado",
+   "puntuacion": 3.0,
+   "destacada": false
+  },
+  {
+   "titulo": "The Pokémon TCG 30th Celebration Ultra-Premium Collection is back in stock at Amazon: Shop for $454.99",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVkyNnJQVFJWbWVaR1N1RXBMNUlLaHFLc0djOTEyTlFIX2tmQ29mamN1M2tweUtvRzg0U24wekU4ZmdWdnhRYXNqd00wZUpvRXNSVGNBbkJabWFnSVFRRVJmWnYzX2FORDZuX1ljVXRwa3hqd09oR01XRmJmaExZT3VzV2VlSGcwREdQV2xhenQ5ZEpo?oc=5",
+   "fuente": "Mashable",
+   "fecha": "2026-12-12T02:02:32+00:00",
+   "dominio": "mashable.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 3.0,
+   "destacada": false
+  },
+  {
+   "titulo": "Best Black Friday Pokemon deal: Mega Evolution Pitch Black Booster Bundle is just $49.99",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDRFM3BCM3kxenhlejBVdHVoTjlBaTFqX1FMa3J5bEdmT0ZrcEhISEMyZWs2RlpNa2YyRlBOcWFqdGRPbjhJdWRvTnFyUWxYbnRDZHdXRm1XdzRJRTA4aS1mekJTcmlQUTNIMkV5aUdZcnRZQjZCbnlFTWpGbmNUUnBpcFVrNUF6a0VWREZVOTVIcXlieEh2eVNwOGF6bFRCTkE?oc=5",
+   "fuente": "Mashable",
+   "fecha": "2026-12-11T23:05:26+00:00",
+   "dominio": "mashable.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 5.0,
+   "destacada": false
+  },
+  {
+   "titulo": "Best Pokémon TCG deal: 30th Celebration Booster Bundle is now under $70 at Walmart",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN0M1b2lvYW56WmpXNy1fY09fVFd1UlZNSlVOY1pYMDduVGl2R3ZHV29BVFlaZFBwUVJCaWNoYl82aTNsaHNqM0d2ZW1hSm9ScVpsQUdxXzZIUTBaZ3JMMEJLN3BHWWNIZVB2SGcyNU84N1YxanN0M3M4cWduOW50R3JEbHBCZE0?oc=5",
+   "fuente": "Mashable",
+   "fecha": "2026-12-11T22:59:05+00:00",
+   "dominio": "mashable.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 3.0,
+   "destacada": false
+  },
+  {
+   "titulo": "Abrimos la nueva ETB de Pokémon: Dominio Delta y el Mega-Rayquaza ex",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFl0dWdNVG5CYkZybzFiczdsSnRMWUZ2TUlwV24xMUdaSUsyZlF3blhicjZhTFg1cXZwQlV5SjVicEFobWs3TVlCNGNMTk5SeVpWcnd3cmN0bW45X0JKWm9maExLc0J5VkJoYzM2LVRILXoyRm5ock55aVBuU3RzcG9pN2Fvb0tkLWpkSW1wTlVTWmpCaWVCZFpQcnBpUWpQTlhMSk1uZnc5aXBIOHhNSExVc21jVzRnTWRQLWtTVm1zTVRaWlHSAdABQVVfeXFMT3VyYnh1MEdGUVdfZVF3UTRjUU1MMWFPMG5fQXlXdTYwUW5PZWx0VjZ6dUJJeThfNUxQdHhoNzdNOEtDYXVzU21TY0Z6UE0tYW1HS01wQjBaWkNqbEc1aVJ3ckhST205SWJhUDBsdG04eWlIVjAwRHFiUjJjZ21DbW5vY1gtajE0amRGT2tjODZUMFphbC1hb2RHbmdSSDAxS1h4amFZeFQ1cHJPcG0yaFdEMGl0M2p2NExqSkxJNkFrU3ZBZDE4eW5qX3VHeGVwMQ?oc=5",
+   "fuente": "Libertad Digital",
+   "fecha": "2026-12-11T19:43:13+00:00",
+   "dominio": "libertaddigital.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 5.0,
+   "destacada": false
+  },
+  {
+   "titulo": "Best Pokémon TCG deal: 30th Celebration Ultra Premium Collection back in stock and under market price",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjFiOHpsWFc2Qm02eTN3MkszQUpSZExwakp6ZE1BYllZeUNraC1MRzBldHpGRmhSSGFlcVZ5VHpzMXRrRzBlU293SFlmNVVlN1lTUjhSRm5nRXBPQ1V1N19oU2IzQTA1Z0hlWC1HTmlnZ0N5ZTM4RDB6MExhZ1MzZ2tSTUdMeUxNdWVLM0RWWWRxaThX?oc=5",
+   "fuente": "Mashable",
+   "fecha": "2026-12-11T18:58:46+00:00",
+   "dominio": "mashable.com",
+   "imagen": "",
+   "categoria": "mercado",
+   "puntuacion": 3.0,
+   "destacada": false
+  },
+  {
+   "titulo": "Cyberpunk TCG's new Edgerunners mechanic rewards players for risking cyberpsychosis",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNXFMNkNrdzFPVldaREdpYXRlOVRPSUlDdkpVYnJXMDgySkNTb3c5VV9wcV90YmRGcVRCeDZrSkp0bUthay1pRS1rV2RjNHMwS1Y0TkpzRDcwOUcySGF4cW9rYl8wajNCMTBLa1BBdjBZbk5WQkRNQWJTMEltTExKS0pIRl9ERE5P?oc=5",
+   "fuente": "Kanto Post",
+   "fecha": "2026-12-11T17:37:47+00:00",
+   "dominio": "kantopost.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 3.0,
+   "destacada": false
+  },
   {
    "titulo": "Pudgy Penguins Just Set a VIBES TCG Auction Record, and Its Next Trading Card Release Is All About Love",
    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR0FpdThtNi13bVU3TWlJUDRKN3FrSjdRMEkwNWt1QVk2YmZKOEVYSVlwRXVWYlBtWjZablNjVXBWcTRCWFJQMUNsU2VVU2tRTmkzS0RFN3RQSjRoWUtWYU9pMlBfbEU4MEtjelh6WGptU1VZOUp5Y1RpdEJIbnNVeFgyU25obkNxaXBTQXhNazhKdlBtV05RcjY2dlFOMDVKekNiMW1PaWVYRWljSG51NC1XUU9qaExGT3EzaE5oR3JLS2NtaENkdWcxajVOaVNRWHprTG5HRnY1Rkk?oc=5",
@@ -46,6 +145,17 @@
    "destacada": false
   },
   {
+   "titulo": "The Pokémon TCG: 30th Celebration Mini Tin is 26% off at Amazon right now",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNU90dmlCTVpfMkxieDZuaFdFSXd0NnlVaUliWFp3WU5VZ3pucTlyVDgzM2c0RlRsTUJEdU00QzVLazNVVEZHeWprSFlZWFFTX3I4V0ZzaVEzd3dsUTJyOWdncUh1dkpVTlZCMW4tVQ?oc=5",
+   "fuente": "Mashable",
+   "fecha": "2026-12-11T14:23:43+00:00",
+   "dominio": "mashable.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 3.0,
+   "destacada": false
+  },
+  {
    "titulo": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145",
    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUI1a0x1dUhjN21uYUJZNG9GYl96a3FyelBldjhQdE5vOTAtTlBYS1dsRlpCU2JHdVdBaFlYOEdpN1RsTVRkdzhtbUQ1OEhHWlg4TnZjc3Ffel9GOFZJaEhJMVdLOEpjRmZwTGdIZjFVYUdfaDhhQ2dTSGZTRk9CYXZWWllfV1JiT2Ew?oc=5",
    "fuente": "Mashable",
@@ -76,17 +186,6 @@
    "imagen": "",
    "categoria": "mercado",
    "puntuacion": 3.0,
-   "destacada": false
-  },
-  {
-   "titulo": "Best Black Friday Pokemon deal: Mega Evolution Pitch Black Booster Bundle is just $49.99",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDRFM3BCM3kxenhlejBVdHVoTjlBaTFqX1FMa3J5bEdmT0ZrcEhISEMyZWs2RlpNa2YyRlBOcWFqdGRPbjhJdWRvTnFyUWxYbnRDZHdXRm1XdzRJRTA4aS1mekJTcmlQUTNIMkV5aUdZcnRZQjZCbnlFTWpGbmNUUnBpcFVrNUF6a0VWREZVOTVIcXlieEh2eVNwOGF6bFRCTkE?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-11T10:17:26+00:00",
-   "dominio": "mashable.com",
-   "imagen": "",
-   "categoria": "general",
-   "puntuacion": 5.0,
    "destacada": false
   },
   {
@@ -123,12 +222,23 @@
    "imagen": ""
   },
   {
+   "titulo": "Best Pokémon TCG deal: Chaos Rising Booster Display Box back below $200",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTd3dTd5bTdPZVRVSmptakRmNHpIdllyME9XVGdpc3ZNMVdEaXJPUlVRSm5HeVBtZkJKcFZIUkFPS1VtM0cyS0pXcWVwSnlLSmhyUmxzRlNHdkZ3R2V5MWZyYVQ5bGRjUHRncUxyY2dxUHFzV1puX29FcEM1V0VaM0MtN1hzRHlW?oc=5",
+   "fuente": "Mashable",
+   "fecha": "2026-12-11T06:38:09+00:00",
+   "dominio": "mashable.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.9,
+   "destacada": false
+  },
+  {
    "titulo": "Robo de cartas Pokémon en Barcelona por valor de 53.000 €",
    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTE1hYmltY2poRk45U1hjNEQ2eU8xNlk2VTcyMnFCUjZHRU5PYV9pa2JzLXhObGxfeFRaalM3YU9ieXQtUnhHTHNWdWVDTjBSclREeTY1R0VvM1pZNzFMSkh2TDZIcXBYR3hsdWlSalRVbmlkaG9VZzEzcEVlVDdVeGxHV0oyNEhBNmZsVjdfUHhObVEyWVVIbDEybzdVaHh1TEJxTHVaR2luNnRISVcwLXo3NWhZemc?oc=5",
    "fuente": "MónTerrassa",
    "fecha": "2026-12-11T05:45:00+00:00",
    "categoria": "mercado",
-   "puntuacion": 3.0,
+   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -139,7 +249,7 @@
    "fuente": "SNKRDUNK",
    "fecha": "2026-12-11T05:41:18+00:00",
    "categoria": "mercado",
-   "puntuacion": 5.0,
+   "puntuacion": 4.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -150,7 +260,7 @@
    "fuente": "Mashable",
    "fecha": "2026-12-11T04:51:17+00:00",
    "categoria": "general",
-   "puntuacion": 3.0,
+   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -161,18 +271,7 @@
    "fuente": "Mashable",
    "fecha": "2026-12-11T02:22:40+00:00",
    "categoria": "general",
-   "puntuacion": 3.0,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnlFcEpCRFNHNW5MMWVBbW1reWhjQ0U4ZUFlSGUxWjRIdXR2M3o2X3FzQ2dtYUx0V1Z6clJ1N0Z3Yk9XemJTZEx3dVJETk5BREx1cXhhRFVvVE0tUGlpc0xSNFEzQUtTYU5QZDBnWWNCdC1MREo2QnVmZ1hGcFNHRU5hVFVlbjl6dFFJbjEycFZscDRUMlNwbTI1SVJCUQ?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-11T02:22:05+00:00",
-   "categoria": "mercado",
-   "puntuacion": 3.0,
+   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -183,7 +282,7 @@
    "fuente": "Mashable",
    "fecha": "2026-12-11T01:22:29+00:00",
    "categoria": "mercado",
-   "puntuacion": 11.0,
+   "puntuacion": 10.9,
    "destacada": true,
    "dominio": "",
    "imagen": ""
@@ -194,7 +293,7 @@
    "fuente": "Crypto.com",
    "fecha": "2026-12-11T01:17:54+00:00",
    "categoria": "general",
-   "puntuacion": 3.0,
+   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -207,7 +306,7 @@
    "dominio": "mashable.com",
    "imagen": "",
    "categoria": "general",
-   "puntuacion": 3.0,
+   "puntuacion": 2.9,
    "destacada": false
   },
   {
@@ -216,7 +315,7 @@
    "fuente": "Centro Pokémon",
    "fecha": "2026-12-11T00:32:32+00:00",
    "categoria": "general",
-   "puntuacion": 3.0,
+   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -227,7 +326,7 @@
    "fuente": "Mashable",
    "fecha": "2026-12-10T20:57:30+00:00",
    "categoria": "general",
-   "puntuacion": 3.0,
+   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -238,7 +337,7 @@
    "fuente": "Mashable",
    "fecha": "2026-12-10T20:04:51+00:00",
    "categoria": "general",
-   "puntuacion": 5.0,
+   "puntuacion": 4.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -261,17 +360,6 @@
    "fecha": "2026-12-10T18:29:00+00:00",
    "categoria": "general",
    "puntuacion": 3.9,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "The Pokémon TCG 30th Celebration Ultra-Premium Collection is back in stock at Amazon: Shop for $454.99",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVkyNnJQVFJWbWVaR1N1RXBMNUlLaHFLc0djOTEyTlFIX2tmQ29mamN1M2tweUtvRzg0U24wekU4ZmdWdnhRYXNqd00wZUpvRXNSVGNBbkJabWFnSVFRRVJmWnYzX2FORDZuX1ljVXRwa3hqd09oR01XRmJmaExZT3VzV2VlSGcwREdQV2xhenQ5ZEpo?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-10T18:21:09+00:00",
-   "categoria": "general",
-   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -308,6 +396,17 @@
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "The rarest and most expensive Lorcana cards of 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yc3AwRGE1amhySExNU2J1Tm0taU1xaGV5VUlNZEYyekFEcnFraFRRMHAwdUFhUGlLSXFFOGhRb2pHQzk1Y3Y4eUdxQmpYQ0ZVbHdNWm5jX2hCOE52Q19tRnNJcF93VmxXT18zTDF5eDBoeXZDNzlB?oc=5",
+   "fuente": "Wargamer",
+   "fecha": "2026-12-10T17:07:03+00:00",
+   "dominio": "wargamer.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.9,
+   "destacada": false
   },
   {
    "titulo": "Cartas Pokémon oficiales en Argentina: quién las trae y qué falta",
@@ -354,22 +453,22 @@
    "imagen": ""
   },
   {
+   "titulo": "Pokémon TCG Pitch Black booster bundles are 25% off in Amazon's year-end sale: Save over $17",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDRBZWJiVGxvTVlHMDZrSlI3dVRFN1NQTjBwWkltY1hRNFlJS0NkRGgyblU1NkItdXdEWFZfbk5oeUNPTllPUXpTdE1iUEVYczJMdW5uenBNTW81QTN0WXRaRXRINVJKV29saXlkNWFFT1Y1TWlxTWF2YlZpd0FZZzZncXFSNnc?oc=5",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-10T16:23:03+00:00",
+   "dominio": "shopping.yahoo.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.9,
+   "destacada": false
+  },
+  {
    "titulo": "Consigue a Yveltal Shiny gratis en Leyendas Pokémon: Z-A con este código de Regalo Misterioso",
    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUVMV3hWOWNOWk9uUVo3R3NtUU5DOTEyUmNaTmlNR0hqWmo2WEFORVM3UV9qNUtJS2Ewc0tjSEhyY1hSYjU1d2VfZkpIdHZFdkM1c2V5UXRVcEZ6LXp3YWd4djF6LTBCTVFEVmo3Z1pCRXk5OFg0cVloSFFabHFEZTlEVmFxTUgyYUdpRkJsOXRPTS1Ob2cxYXBvZ01USFdpZnpsZS02VQ?oc=5",
    "fuente": "Centro Pokémon",
    "fecha": "2026-12-10T16:01:48+00:00",
    "categoria": "general",
-   "puntuacion": 2.9,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Best Pokémon TCG deal: 30th Celebration Ultra Premium Collection back in stock and under market price",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjFiOHpsWFc2Qm02eTN3MkszQUpSZExwakp6ZE1BYllZeUNraC1MRzBldHpGRmhSSGFlcVZ5VHpzMXRrRzBlU293SFlmNVVlN1lTUjhSRm5nRXBPQ1V1N19oU2IzQTA1Z0hlWC1HTmlnZ0N5ZTM4RDB6MExhZ1MzZ2tSTUdMeUxNdWVLM0RWWWRxaThX?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-10T15:59:44+00:00",
-   "categoria": "mercado",
    "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
@@ -426,17 +525,6 @@
    "fecha": "2026-12-10T14:11:16+00:00",
    "categoria": "general",
    "puntuacion": 6.9,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "The Pokémon TCG: 30th Celebration Mini Tin is 26% off at Amazon right now",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNU90dmlCTVpfMkxieDZuaFdFSXd0NnlVaUliWFp3WU5VZ3pucTlyVDgzM2c0RlRsTUJEdU00QzVLazNVVEZHeWprSFlZWFFTX3I4V0ZzaVEzd3dsUTJyOWdncUh1dkpVTlZCMW4tVQ?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-10T14:05:04+00:00",
-   "categoria": "general",
-   "puntuacion": 2.9,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -524,7 +612,7 @@
    "fuente": "FreakEliteX",
    "fecha": "2026-12-10T05:15:27+00:00",
    "categoria": "general",
-   "puntuacion": 2.9,
+   "puntuacion": 2.8,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -535,7 +623,7 @@
    "fuente": "Locos x Los Juegos",
    "fecha": "2026-12-10T01:11:25+00:00",
    "categoria": "general",
-   "puntuacion": 2.9,
+   "puntuacion": 2.8,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -546,7 +634,7 @@
    "fuente": "Pokemon-France.com",
    "fecha": "2026-12-09T23:59:46+00:00",
    "categoria": "general",
-   "puntuacion": 4.9,
+   "puntuacion": 4.8,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -557,7 +645,7 @@
    "fuente": "TV Azteca Jalisco",
    "fecha": "2026-12-09T23:10:55+00:00",
    "categoria": "general",
-   "puntuacion": 2.9,
+   "puntuacion": 2.8,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -568,7 +656,7 @@
    "fuente": "Nintenderos",
    "fecha": "2026-12-09T21:15:26+00:00",
    "categoria": "general",
-   "puntuacion": 2.9,
+   "puntuacion": 2.8,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -579,7 +667,7 @@
    "fuente": "Joseph Writer Anderson",
    "fecha": "2026-12-09T20:12:35+00:00",
    "categoria": "mercado",
-   "puntuacion": 2.9,
+   "puntuacion": 2.8,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -612,6 +700,17 @@
    "fuente": "ICv2",
    "fecha": "2026-12-09T18:16:01+00:00",
    "dominio": "icv2.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.8,
+   "destacada": false
+  },
+  {
+   "titulo": "2027's Pokémon TCG movie takes place in a world without Pokémon",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JSDJXZDJqcWhQSU5sdDFzdzlqd1NvZ3pudTNtQWJkNXcyeFNtWE9mbGtSSkdHN2p4VW5PdWJCQmJOaDduX056YkZ4T2dBWGdiY0RZOTZKVDYwS1AwdkM4ZGUyVVVHZnh3U24tTUp6c0tyVTBEei02MDRrOA?oc=5",
+   "fuente": "Wargamer",
+   "fecha": "2026-12-09T16:46:56+00:00",
+   "dominio": "wargamer.com",
    "imagen": "",
    "categoria": "general",
    "puntuacion": 2.8,
@@ -794,6 +893,17 @@
    "destacada": true
   },
   {
+   "titulo": "All upcoming & live events in Pokemon TCG Pocket",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlhaaVg4b0FrRkc4MUJuQVgwckcxNlQ2RUtWNFRUQ3RURDFwSWNIX29WSkRLb3NlcWFRMXJmRzVoY3FOMFJXODJhbnlrMUxZVXRjNnBvWkF6TDExYUpaOEYzWTd3UmQzQ3hoRVh4YlM3dnJORUQ2UkJhbHBhV2hnWVdEemhaWWYzLWZWaThZX1VyQkZDVWVKR3RCVjREaHh5?oc=5",
+   "fuente": "Dexerto",
+   "fecha": "2026-12-09T08:00:00+00:00",
+   "dominio": "dexerto.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 4.8,
+   "destacada": false
+  },
+  {
    "titulo": "Gráfica del día: ¿Cuáles son las cartas de Pokémon más falsificadas?",
    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWklNaGtrWDNSeUQxZVNCSG5JV1BWMW9sQTU0WklLUFNxRERyMGR5eXFhRW8tZi1pX2hxbkJNZHBBRXRRazJpZTR4WXdhMFNKcFdVVEhWTE14SnVIaDRXY2QtWmhqcVlRU3llcmNaVjhqY0lBY0dnbUFZZkJPMncyaEFZeUNITXBZQjR3TktZbDBzd3B1?oc=5",
    "fuente": "Revista Merca2.0",
@@ -810,7 +920,7 @@
    "fuente": "Centro Pokémon",
    "fecha": "2026-12-09T05:38:26+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -821,10 +931,21 @@
    "fuente": "Centro Pokémon",
    "fecha": "2026-12-09T05:14:08+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "Pokémon: Wild Card presenta un nuevo tráiler y confirma su estreno para el segundo semestre de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVEpvU1NQRXBMUDB1ZlRzUjZiTlBzRnZUWDhnWGFudlhxeHhSaVdaSFA2eV9EXzFucll4NDUwRDNfUXFXVnFuRWZ6RTg0VmFCOEVJY05yN1Q2UnNiYVpyR21ZcXYyalowb2VuVHViQUhQQ3lBcHAxcFB4OUtZR0dPUDlXUzR0aURzZXoxSVVwcWdpSS1uUzZ6OU5LVXRmWjhNbEZmbDVxR0VzWUQwZXRLNVhYZF9BSkkzN0pUS3doTmpnUExQVkJYS1Z4aw?oc=5",
+   "fuente": "tecnautas",
+   "fecha": "2026-12-09T04:33:16+00:00",
+   "dominio": "tecnautas.cl",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
   },
   {
    "titulo": "Ya disponible la primera ola de iconos del pase de expansión: Accesorios Asombrosos de Pokémon Pokopia para Nintendo Switch Online",
@@ -832,8 +953,8 @@
    "fuente": "Centro Pokémon",
    "fecha": "2026-12-09T04:16:36+00:00",
    "categoria": "lanzamiento",
-   "puntuacion": 10.8,
-   "destacada": false,
+   "puntuacion": 10.7,
+   "destacada": true,
    "dominio": "",
    "imagen": ""
   },
@@ -845,7 +966,7 @@
    "dominio": "pokemon.com",
    "imagen": "",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false
   },
   {
@@ -854,7 +975,7 @@
    "fuente": "Japan Anime News",
    "fecha": "2026-12-09T02:00:00+00:00",
    "categoria": "lanzamiento",
-   "puntuacion": 9.8,
+   "puntuacion": 9.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -865,10 +986,32 @@
    "fuente": "LifeBoxset",
    "fecha": "2026-12-09T01:09:00+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "Pokémon: Wild Card llegará a los cines en verano de 2027 y revela un nuevo tráiler",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVG53b2xOdm90RlBBcUpCWjNiRlJRTEdnSkE4cFh0dnBhM0Z6OTIwYldCc3ZyNTc0RndSUUNQS2VHT2FfdFQ0RE5lXzVZaVR2MlFNYldMY0dmNVotWmh3eDB6TUlzb1U5NWtyVW5WR1VfVTdlem5ZWk9Fc2V4dDdjdElBZHRNQVRZVFNRdy1YZktIQlpKMkNmTnZjN1hOQk5XQnJGaWlnblg?oc=5",
+   "fuente": "geekzilla.tech",
+   "fecha": "2026-12-09T01:00:00+00:00",
+   "dominio": "geekzilla.tech",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
+  },
+  {
+   "titulo": "Pokémon Wild Card nos muestra su teaser ampliado",
+   "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40Y3NOVTlHRzdMcllGNkNZczloRkNKWWIzb2lWVDdmUjhsNWpXQ2xDRG44X25XZEhDVzlodGVQQXU0M19zVUpxdnpnVnB1VmFHQ2FhWkdpRFFsY0JscW9hT0RSZ0FhSEc2NHFzaw?oc=5",
+   "fuente": "NextGame.es",
+   "fecha": "2026-12-09T00:34:00+00:00",
+   "dominio": "nextgame.es",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
   },
   {
    "titulo": "The 8 Most Expensive Aura Seeker Pokémon Cards",
@@ -876,10 +1019,21 @@
    "fuente": "Joseph Writer Anderson",
    "fecha": "2026-12-09T00:23:37+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "‘Pokémon: Wild Card’ revela nuevas imágenes y presenta a Mimikyu",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamx2X21GVzNFYk5zZTV4QU9idFRUSVdyek0wQ1FPQk9mcGJaSG4zY1l5dm9KbHF4anBwaU9fWFVoSUUwYmNieWE5dXJ3MHphZ1JGWHhONkdkb3BLNmEtZHdfMFdZZzZoaE5pWWdhX2x2RExHMFcxWWNtbS1CcFZDVFE5NFZMWmk4aFo5WDlKS25yQmplQ3JfNmpB?oc=5",
+   "fuente": "Maya Comunicación",
+   "fecha": "2026-12-08T22:39:22+00:00",
+   "dominio": "mayacomunicacion.com.mx",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
   },
   {
    "titulo": "Pokémon: Wild Card revela nuevo teaser y confirma estreno para verano de 2027",
@@ -887,7 +1041,7 @@
    "fuente": "Kudasai",
    "fecha": "2026-12-08T22:24:55+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -898,7 +1052,7 @@
    "fuente": "Locos x Los Juegos",
    "fecha": "2026-12-08T21:59:49+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -909,7 +1063,7 @@
    "fuente": "IGN Latinoamérica",
    "fecha": "2026-12-08T20:43:24+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -920,7 +1074,7 @@
    "fuente": "Joseph Writer Anderson",
    "fecha": "2026-12-08T20:00:57+00:00",
    "categoria": "mercado",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -931,10 +1085,21 @@
    "fuente": "GameRant",
    "fecha": "2026-12-08T19:35:15+00:00",
    "categoria": "lanzamiento",
-   "puntuacion": 7.8,
+   "puntuacion": 7.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "Pokémon sacará una película de gente jugando cartas en la calle",
+   "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFWnNGRjd4LXVsS1lQM0d0Zl9sT1pOOVAzTVhZakxVTkpHR3pDWktiZ1hSMlZYTURWTVhOWE5fci1iYzRGM25LeXZ1bG4wcXFhRUNVOTBTYkhoU3VvVWdUbmRFWUQ?oc=5",
+   "fuente": "https://neutralgame.com.mx/",
+   "fecha": "2026-12-08T19:31:42+00:00",
+   "dominio": "neutralgame.com.mx",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
   },
   {
    "titulo": "Pokémon: Wild Card, nuevo tráiler confirma cuándo veremos el estreno de la película",
@@ -942,7 +1107,7 @@
    "fuente": "GamerFocus",
    "fecha": "2026-12-08T19:24:54+00:00",
    "categoria": "general",
-   "puntuacion": 2.8,
+   "puntuacion": 2.7,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -968,6 +1133,17 @@
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "Pokémon: Wild Card llega al cine en 2027 con CloverWorks",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWNlZUpqUkY5LUVtelhiZGw5TDRtbjRUVlRHT0Zvc0ZFaE9rbW1ZMm01T0gweDVuVEFOeTJjdm9GenNIYXFlT1gtaENIQTZ5MENqWTNBX2hVWVZzTzdsWExKeXR5dUJ2d0F6T01WZzhHQXAzOHJXRlUwSW5SLV9Ca05RcnQ?oc=5",
+   "fuente": "Anmo Sugoi",
+   "fecha": "2026-12-08T18:30:10+00:00",
+   "dominio": "anmosugoi.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
   },
   {
    "titulo": "‘Pokémon: Wild Card’ New Teaser Trailer & More Details Drop",
@@ -1001,6 +1177,17 @@
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "[Act.] Pokémon Wild Card lanza nuevo tráiler y confirma ventana de estreno aproximada para Japón",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNl90NUp4RkhZeHFheVNRakJJQkREOXpZenhLZDBuV0RMNmFGNUYwcnNTSC1DT21jWHppM1RhS0NnaDRTM29JdE1TdnNIU0tmalFhVHlMblBHM1ZSQ0ZUMlB5bTJ4djV4U0lDUVRDaVZ5LUlHRlN6WEJReHNURGJhRFd1MDV0Zmlibk5Bd0pYRmlGbEJ5UDVNbFJzVzVLVWxvRkwxLVgtS3hlWUdSbTJUS2ZoTnY3bTNYYWVMVmNQczNPaTU0?oc=5",
+   "fuente": "Nintenderos",
+   "fecha": "2026-12-08T16:03:35+00:00",
+   "dominio": "nintenderos.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
   },
   {
    "titulo": "Pokémon: Wild Card tiene ventana de estreno y teaser tráiler",
@@ -1124,6 +1311,17 @@
    "imagen": ""
   },
   {
+   "titulo": "Pokémon: Wild Card se ambienta en el mundo real y llega en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fZmRjTEhFd2h1QjZBUXctRnZreEQxOU5ybUtpOWlnWEpRMENkVFBfeXRqcmZpYWw2MHFqX2VUcW51V0kwWkJ2WXZjanpvMGFsOUlvcHhZMDIwRHEwS0wtT2FSTXdtUGVZUDF2Sk0zWVE?oc=5",
+   "fuente": "Anmo Sugoi",
+   "fecha": "2026-12-08T13:28:35+00:00",
+   "dominio": "anmosugoi.com",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
+  },
+  {
    "titulo": "Best Pokémon TCG deal: Grab the Lumiose City Mini Tins at market price",
    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KN0phYjRfc2FZWXp5NEVZc2EtWkVSSUE0Q0VKSlp3WlJyTGc3N3VxcURBdW1OS3BoUUozNXhYRjZiN0twVElYTG1tRkRlenUyYUludENSZjBTWEdjTGg0RUdkWlBRZGhVUERlVVpEVXo3b2hoY21kTlp3?oc=5",
    "fuente": "Mashable",
@@ -1146,6 +1344,17 @@
    "imagen": ""
   },
   {
+   "titulo": "Pokémon: Wild Card, película de CloverWorks, revela su segundo tráiler; estreno en verano de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0ZpZ1paMlp1Yy1YaUlIR0M1WndibWpsSTZCUlRrZ0s1ZHlpY1lyQkx5NVVWdkxzRGk5ZXlkT2FBSTRxN2JHallxeGJVS1ZEdzFCMTVlQ0VXMnc1S2RQM19HNUtUdXpJWUduVnpuaUFFamRIeFRSb3pjRnM2NTdVbnBIRUNNZVhqc2RsX2ExbTVLX0JrbTd4VjRQNW0xUFVvOHZCLVE0QU9aMnZ1OFp3OXpaOEJEa28?oc=5",
+   "fuente": "Expo TNT",
+   "fecha": "2026-12-08T11:47:20+00:00",
+   "dominio": "tntweb.com.mx",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.7,
+   "destacada": false
+  },
+  {
    "titulo": "Upcoming Pokémon TCG Movie Continues To Look Weird And Wonderful In New Teaser",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRGVtenNGSlgzRnZza0FCNHlvWWZlOGpHaWVnRlAxczVmeUQ4QVB1WWV1bmZWNzFmVG54WGg3ZkRtb0RXZVlQOFNNOWtEOEItX29mX3ZGRFduT2xzdDVqS2d6NWdyLUhabThPb0YzYUI3T1RWMFVlQmZMemZzdHF2MUd0a1hxb1ZLai0xZ1c5OGZ4Wlp1V3kxaGd1cGp6UDdiNVpqMUpvYkdiY1RGZUdrQ2EwdVIyRHhzUEZIYQ?oc=5",
    "fuente": "Nintendo Life",
@@ -1157,26 +1366,37 @@
    "imagen": ""
   },
   {
-   "titulo": "[Act.] Pokémon Wild Card lanza nuevo tráiler y confirma ventana de estreno aproximada para Japón",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNl90NUp4RkhZeHFheVNRakJJQkREOXpZenhLZDBuV0RMNmFGNUYwcnNTSC1DT21jWHppM1RhS0NnaDRTM29JdE1TdnNIU0tmalFhVHlMblBHM1ZSQ0ZUMlB5bTJ4djV4U0lDUVRDaVZ5LUlHRlN6WEJReHNURGJhRFd1MDV0Zmlibk5Bd0pYRmlGbEJ5UDVNbFJzVzVLVWxvRkwxLVgtS3hlWUdSbTJUS2ZoTnY3bTNYYWVMVmNQczNPaTU0?oc=5",
-   "fuente": "Nintenderos",
-   "fecha": "2026-12-08T10:07:14+00:00",
+   "titulo": "Pokémon: Wild Card estrena tráiler con Mimikyu y confirma su estreno en Japón | #Anime #Pokemon #PokemonTCG",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVJxZjMzVk9iSUxMWjdmQ1lYWWZsZ0QxWDZ1ZUVaVTRYeEVobjB3REdHMjZ0dmp2b255Y185ZXBCSXhZTWdXQkRaVW9lU1g2M0RIRlhEU1hBVFltV2toaUh4c1JYYW5kZnAzdlFuekFLVVFMdE9vRXItR1RCaGhURy1MNUlMbTNBbk53aGZ3RS1yTzNEUnE3ZnlqdVAxUQ?oc=5",
+   "fuente": "MultiAnime.com.mx",
+   "fecha": "2026-12-08T11:18:07+00:00",
+   "dominio": "multianime.com.mx",
+   "imagen": "",
    "categoria": "general",
    "puntuacion": 2.7,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
+   "destacada": false
   },
   {
-   "titulo": "Best Pokémon TCG deal: 30th Celebration Booster Bundle is now under $70 at Walmart",
-   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN0M1b2lvYW56WmpXNy1fY09fVFd1UlZNSlVOY1pYMDduVGl2R3ZHV29BVFlaZFBwUVJCaWNoYl82aTNsaHNqM0d2ZW1hSm9ScVpsQUdxXzZIUTBaZ3JMMEJLN3BHWWNIZVB2SGcyNU84N1YxanN0M3M4cWduOW50R3JEbHBCZE0?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-08T10:01:41+00:00",
-   "categoria": "general",
-   "puntuacion": 2.7,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
+   "titulo": "Pokémon: Wild Card Movie by CloverWorks Reveals Second Teaser Trailer, Summer 2027 Release",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYjJXQVZ0cXhENlJicUlocEI4ZkdTczRYWUMyZmcya3hWazdFNkxzLUNtSXNCU2o5bVY5Y3RBYlZ3NVZDRlZrUzZ6d3pmOFRRbm11Vzdtckt5cjhvUU9wbmY5N1dtRDJqenliRVhPeFV4UTNnUldyQS1kcHktSWt0N3FGOXRfb0hKdzFzMk5VbUNOaXhXdTc5Y3FFSUszbVpaWUF2a0FLNklTOEdyRXBVR1ZB?oc=5",
+   "fuente": "Anime Corner",
+   "fecha": "2026-12-08T11:07:46+00:00",
+   "dominio": "animecorner.me",
+   "imagen": "",
+   "categoria": "lanzamiento",
+   "puntuacion": 9.7,
+   "destacada": false
+  },
+  {
+   "titulo": "Pokémon sorprende con un nuevo lanzamiento para poner fin a su 30 aniversario",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOS1fWU1JdmZuWkxFQVV6R05UMjVPdFh0ZUpmOFd0STdLX29rNm5hamlaaXpFMW9nNFdhamNWOHV3RFMzYnhtUThLenhjTWdJVTZJQkM5S1RTOGpvTkdOMEhsWGw1UXluZHVucE9lR3RTSXM2am9mc1FOMlg3OFdBcFhoV0hzQjQyd2ZsQkgyYzdtRDlYTnFOTzdoZU83Z194U2R6M2p1bUxZNzN0RU13LUNvTGJRd3RsbVBRemoxSGFKUGpDRmY0NFpvMFl5WTc1aERCVzhvc2xjVGph?oc=5",
+   "fuente": "La Razón",
+   "fecha": "2026-12-08T11:00:00+00:00",
+   "dominio": "larazon.es",
+   "imagen": "",
+   "categoria": "lanzamiento",
+   "puntuacion": 5.7,
+   "destacada": false
   },
   {
    "titulo": "Misiones de la semana community de diciembre en GCC Pokémon Pocket",
@@ -1206,8 +1426,8 @@
    "fuente": "stupidDOPE",
    "fecha": "2026-12-08T05:11:04+00:00",
    "categoria": "mercado",
-   "puntuacion": 10.7,
-   "destacada": false,
+   "puntuacion": 10.6,
+   "destacada": true,
    "dominio": "",
    "imagen": ""
   },
@@ -1217,7 +1437,7 @@
    "fuente": "ScreenRant",
    "fecha": "2026-12-08T05:00:19+00:00",
    "categoria": "general",
-   "puntuacion": 2.7,
+   "puntuacion": 2.6,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -1228,7 +1448,7 @@
    "fuente": "Centro Pokémon",
    "fecha": "2026-12-08T04:33:15+00:00",
    "categoria": "general",
-   "puntuacion": 2.7,
+   "puntuacion": 2.6,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -1241,7 +1461,7 @@
    "dominio": "nintendosoup.com",
    "imagen": "",
    "categoria": "lanzamiento",
-   "puntuacion": 5.7,
+   "puntuacion": 5.6,
    "destacada": false
   },
   {
@@ -1250,7 +1470,7 @@
    "fuente": "Mashable",
    "fecha": "2026-12-07T21:03:45+00:00",
    "categoria": "general",
-   "puntuacion": 2.7,
+   "puntuacion": 2.6,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -1289,6 +1509,28 @@
    "imagen": ""
   },
   {
+   "titulo": "Walmart rebaja $170 pesos el lote de 400 cartas Pokémon TCG comunes y no comunes de selección al azar",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYk9YclZ4dThiQVZYSUd5R2xUQU82UElJQ2IxalgyN2lzRTRZRHNlQ1ZVUFJIeDR2VW1FSzlieGtiaVJZTm9KaGJabDNlUXZSUFduNGk1bXE1Y1RDZ282OTh5YTI3UDIzd1VEOTFWZks5Mi1HYmZOSU1VdXBLT1k3SlVVTDhVMU9Iei1RRFdIVGtxdWV1R0lNN243VHlOTUIySGYweG03SzNJV0ZKcGFUM1YwRE14OUZWVXZMNktOSFozLXg5MXVMNVFsLUd3dDhTUTNreTd6aXMtMi1vVHJv?oc=5",
+   "fuente": "ADN 40",
+   "fecha": "2026-12-07T12:26:28+00:00",
+   "dominio": "adn40.mx",
+   "imagen": "",
+   "categoria": "general",
+   "puntuacion": 2.6,
+   "destacada": false
+  },
+  {
+   "titulo": "eBay reveals how it tackles Pokémon card price manipulation",
+   "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ndTQycGxCQlF3YjNscE1zaXFYa2I1dU80RWNodVNHNlhBWWVMYjZhcVNwYnVUdnZjclFIbkkzaWx0Vng0bU02a2IxcW5WVktsTDJwcTU5NXpDNWRmNDRIVlpoV1JuLXRzeWVxT25HcWUyLWs?oc=5",
+   "fuente": "Kanto Post",
+   "fecha": "2026-12-07T08:28:20+00:00",
+   "dominio": "kantopost.com",
+   "imagen": "",
+   "categoria": "lanzamiento",
+   "puntuacion": 6.6,
+   "destacada": false
+  },
+  {
    "titulo": "[Pokémon TCG] “Hado Seeker” Launch Day Price Guide: Top 10 Hits & Release Day Market Trends",
    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmFGLVd5OUZvM1kyM2trT1lZV0t3VUNaNzhCNGFhMFBEYWxtZVdFeGc0MFlnb1czaTM2Tkd5eW1mUUFkbXdveGVlNDQyTWJyNG1RQlUzX1l2bTJlc2hfOG9hVE1lRXlEOGFlNk94NTYyWUtJMUxvTUxzelp4Tk1xUmpUbkU3ZGpHM0RORVozS0dlTVJITWIwdjNXblR1S0ZObDlSRFNCNzUtUXBOZ001ZkptNFJOYWozOXVxUXp5ZTdWZEk2YTNHTQ?oc=5",
    "fuente": "SNKRDUNK",
@@ -1316,7 +1558,7 @@
    "fuente": "Polygon.com",
    "fecha": "2026-12-07T02:15:00+00:00",
    "categoria": "general",
-   "puntuacion": 3.6,
+   "puntuacion": 3.5,
    "destacada": false,
    "dominio": "",
    "imagen": ""
@@ -1371,10 +1613,21 @@
    "fuente": "pokemonalpha.es",
    "fecha": "2026-12-06T01:44:42+00:00",
    "categoria": "general",
-   "puntuacion": 2.5,
+   "puntuacion": 2.4,
    "destacada": false,
    "dominio": "",
    "imagen": ""
+  },
+  {
+   "titulo": "Pokemon Center TCG Merchandise Revealed for December!",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM25Wcno1eG9sOXhjSURTX3dTdFBJS0Fqd2lERnNiQkoxaXk4eUxRYXZKUm5lU0NUaWlacl85dUkwcFYxSkIxaExWbFRoLVdRQUlHaGdkREkxQXduOC1qTDdaUEo2OXA0bGdCZmx5SGJTbGo5bWdvNE4tS0hHZGxxMnR3QlpsOUxnRW1kQzdWSQ?oc=5",
+   "fuente": "PokeBeach",
+   "fecha": "2026-12-05T21:20:06+00:00",
+   "dominio": "pokebeach.com",
+   "imagen": "",
+   "categoria": "lanzamiento",
+   "puntuacion": 10.4,
+   "destacada": false
   },
   {
    "titulo": "The 10 Most Expensive Delta Reign Cards In The Pokemon Tcg",
@@ -1384,7 +1637,7 @@
    "dominio": "imdb.com",
    "imagen": "",
    "categoria": "general",
-   "puntuacion": 2.5,
+   "puntuacion": 2.4,
    "destacada": false
   },
   {
@@ -1393,261 +1646,8 @@
    "fuente": "TV Azteca Laguna",
    "fecha": "2026-12-05T20:26:19+00:00",
    "categoria": "general",
-   "puntuacion": 2.5,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon TCG Pocket December 2026 Missions & Rewards",
-   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdTh4RTRrcXlHaTNnNmVxc3BzTzdYWjBoM3ZuNGtBdVpOUXVLWHlqRVdWOUZKOEhHNl9pbnVGWjQyZ1I5THMwS1kxeWQxR053dk9tZi1odERxcV9NRkxkR1VyOWVYQ0hlemlqeGh6ZUZpYmJmV0RNQi14bzNsYldzTWpXMGNORE4yR2hCSTRfdHdnSVRoRnc?oc=5",
-   "fuente": "Pokémon GO Hub",
-   "fecha": "2026-12-05T19:45:50+00:00",
-   "categoria": "general",
-   "puntuacion": 4.5,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon TCG Officially Reveals 3 New Releases For February 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyU19mc3NsVVFwckpCSnJMTkpXNWotSEtpU0E3cnNOaklHZjhObktpMC1wYkllTjJtZ3RhWXJ6TDJ1OG02dW0xZ1ZmRExZcUlNZXlqSElwTjF4VmtYbFA2VlgweWpVYzNqVjF0TVIxMktGcWpSak94aTBJOEk?oc=5",
-   "fuente": "ScreenRant",
-   "fecha": "2026-12-05T19:00:19+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 10.4,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "PSA Halts Grading on Ultra-Rare Pokémon Cards, Sparking Price Surge Concerns",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUC05X1dKcjc2UFh3U24tcUlpZVdpeEY5WHUtdk9lZEJyM2YwQk1GV3NHTV94VTZJM1o3WDR3bzQwS1BaQXhhZXAyQy1QTnZyVTE1MGhoMW9yNS0wTzBhOFdscU5TWHZieG10ZkZmd0hqOVhLOHdvQWMyWVBWQWN3RTRyUldoTzZIRjVlZzlIWmdiLTMxTThRNzFXbVdzRWMya25KdG5aOTBjbE1y?oc=5",
-   "fuente": "LevelUp",
-   "fecha": "2026-12-05T17:54:00+00:00",
-   "dominio": "levelup.com",
-   "imagen": "",
-   "categoria": "mercado",
-   "puntuacion": 2.4,
-   "destacada": false
-  },
-  {
-   "titulo": "The Story",
-   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1La3l4RGVmMlRENFFZSmphY2hONW1KZF9NUW10QTliMUFuYk1QVU4xWklGQ1VfUk84UWljZWhROW5yaG1uOXFJMzg4ZzJNa1BmMnBCVWZHOG5jZ0ZEUklNbHY2SGZkZnlUOE1QZVV2SkJPekpxbUhaZUl2bVVPNjA?oc=5",
-   "fuente": "GBM",
-   "fecha": "2026-12-05T14:05:39+00:00",
-   "categoria": "general",
    "puntuacion": 2.4,
    "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "30 años después, 'Pokémon' dará un paso histórico en 2027 y se volverá mucho más oscuro",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYTd5V09sZUY3VmlEbkhXc1A2RmlQZG0tdlpaa2JUbm1lNWRWcF95MTV1akRYeTlhdS1GWHRHR2hkUzF6T2lGNGhGRTBHNksyb3c3Vndad0tFaU9fdjB6VzVDZ1dScXlWLUg0WjNta0RwUXFyNU1iSXNzU1ZkVG1EU0h4MmVmSFdnOUhKU1RxMVNfUUFnWnBXc3NETkdZNjJVRjFuTmNHZGxhMVpyTkFqS2RhRjB6Q3NSWEVHcXVmeGFSb3JTczh1MDlDcVotUkx1ZXdBUXItYTJINzNDdGlJY0NMY084YXdO?oc=5",
-   "fuente": "La Razón",
-   "fecha": "2026-12-05T13:00:00+00:00",
-   "categoria": "general",
-   "puntuacion": 2.4,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon trae nuevos diseños de Eevee y sus evoluciones gracias al 30 aniversario",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTmxSZDVMQThNN0xMcXNLaEZTczhoSkxyVFVaSW9nMzZRZE01QmgyZlI2TC0tZlQ2U3BtNmVuSkVFRW1mOWdIdThkbnkwaDZfWXFEemFiX1N2aEo0d3pIYXNHZng1T2hWRVViY1dwWlZyelpmdGpORkUxd1RxVjdPUDE3MnVZb0lFV0QwbHpMd1dWZWVIRC1oWUpXWFhDYjRDQ3ZGRWxKRDBNM25ybjVZNlhfeHU3c08zQm16ZUVxWERRSTZRNU8yY3lRMlYtb3Vod2tRV2xQazJ2Ym1Ya3VHMERRQXRrVjc5?oc=5",
-   "fuente": "La Razón",
-   "fecha": "2026-12-05T08:00:00+00:00",
-   "categoria": "general",
-   "puntuacion": 4.4,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Cómo vencer a Inteleon Gigamax en Pokémon GO: mejores counters",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmNGY0laRS1ETXBUT2ZVWTRYSUhzOE9iN3dkdVoxMzY0Q0FKN0E4TDRzNFhxakVJRFBMQXhpd3RBQmlORUVRS2lXQTlnVExaNXpfMTBYdTlFclFYOUxoNko3S002elU0VVBIZG9sRUVjTmk2Q1lhZmVoR29JcGh4R1JfZHZQQW9WekE0eFM4ZGJHZzYzUFlTUE56RTk0MW9adlE?oc=5",
-   "fuente": "Centro Pokémon",
-   "fecha": "2026-12-05T05:21:49+00:00",
-   "categoria": "general",
-   "puntuacion": 2.4,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon Celebrates 30th Anniversary With New Unova Collection Out Today",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUENCUzJRZjBidlBINkdZRlI4UWNLbVFWbFJta3J1UjhwNFBON0NlNTJtRi1TVTBjdloyV1ItTU1DNENFNlRRQU90VE9WUlA0cXctTWgtdDZwWFNLN1ZXVzg2WEZacGdxSmN4blhEVzF1V3VfUE54ZGEzSlJEYlJkZzAxQQ?oc=5",
-   "fuente": "Comic Book Resources",
-   "fecha": "2026-12-05T00:50:00+00:00",
-   "categoria": "general",
-   "puntuacion": 2.4,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "La fiebre por las cartas Pokémon",
-   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnhZdVNGLXBhYm1XX1I2bFBCZXAzd3hYNG92UENzRFUzSDN0Z2JvRVNxVmF5TXNfZ3p3QnRMWkRZcDZfZFlSTmUzR3dRVlBLenNIVlQ0ZXBTNGpfTVJTTWF4aDZySjRLaHhORk9FLUZIQ0pGVXBXYTJwUXY1WXA3QmlrYmFxaVE3OWc?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-04T18:10:42+00:00",
-   "categoria": "general",
-   "puntuacion": 2.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon TCG: 30th Celebration Tin",
-   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUjdKekFCZDBoQk9lVmFHX3R0TmdwOGIwS1M4OGc5elVXUEF5VmpZc080dzVpU28zYnNfLUd6czVZR2ZIWW9VcG1HMFRaVTdndndabk9nbFlYVjBKOVNRTjBTY0g0YnJQM2tpNV80LTlCUGFVdC1vRzYwdmhWMjVEMw?oc=5",
-   "fuente": "Pokemon.com",
-   "fecha": "2026-12-04T17:08:52+00:00",
-   "categoria": "general",
-   "puntuacion": 2.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon Expands 30th Anniversary Collection With December Releases",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRVHZ6N0JvTUNqdlhMV2hNZFZHZFp1RDBkeGk4NGFKa2xMZmhWRFF4QzM5VDZvWlB0Vm1lZVNrVlp0MkhrM3I4M3JldmxCbVliZGYxM2UyTHdtV3FQd2pSUG5TbGw0TEktSXlUOTEyOA?oc=5",
-   "fuente": "SuaraGarut.ID",
-   "fecha": "2026-12-04T14:35:36+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 5.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon Nocturne Officially Announced With Release Date",
-   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53aE1JREpfN01wWnI1b1RkWnJXWElnTlljM2FVb3gtSVhtbnVtLVJneGNNV1Y0QU5VdDd3S3NtVHFfNEt5djg1WTMxZnliVjdtc19HVU1fLXp6OGVjOTQteWM0RGZ1WmdwSFN2SmN3ZE4?oc=5",
-   "fuente": "ScreenRant",
-   "fecha": "2026-12-04T14:28:51+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 9.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "The Pokémon TCG Prismatic Evolutions Super-Premium Collection is under market price at Amazon — save almost $15",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnZJSzdSREh6ZTJ0bktSTk5PMVJuVkRWTW9JTUJ2alBpSWRieFI2MW5jNzRBZTFCM01jNXVUdU5Pdl9leXFXZnA4dXgwS1F5djFzX0xBUFJDNHRLT0d4YjI2WVVaZDRRQWhDNlkyWkc4TWE0TU1BSnZEWWktYUF3d2RSNG52ckdqcHI0ckpiRElzWmVWRm9KVFl3?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-04T14:01:07+00:00",
-   "categoria": "mercado",
-   "puntuacion": 2.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Last chance to celebrate 30 years of Pokémon? December's final TCG releases collectors shouldn't miss",
-   "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZUJHR04zOXVUM0tmb2taR0lqcWxINzRjSmswNzJkbzA5UUZhRXhKRENjQWxGTUpwWU0tSUQwRTRadDg3RVNDZ3hnUzZxMWw2dTJSRmJHTVhFd1Awbnc3dEticWM4SHNXRDYwWVNtYURiUnNSMk1uYnE4VU5QRmZfZUVoUDExM3dvN0FKZDI5ZHNkazVmYTBlcTlDM2oyanZ4T2t3aXY5LXl4ajFXZGdfSXljVllObUtYbDBmZkg2ZFhCbXFsZkRTNTFySzYyQzRNc19HcUQxaGtZOWZwMC1NUzBfNVJlY0lmVmpCLVR1YVRKb1NUUlBteEtBNTlvUXA0X3pjTF83eEgxb2JMZlHSAZMCQVVfeXFMUEp0SWJsaEtKUGhmdHFfVlFXWC11YlVYQ2hCcVZuV1Q4eF9sbEhsVzhMNlZNbDczLVhKNmw2MElna1lkaUpjd1BRX28yZE8ya0U5d0pxTDVadU9DczVYNU9OTkNCN1RIWFBlUlJ4eEREajZaM2Ywb2liZ1FuMlpOLVZqX3lfS0trWjFObWQyWTJyU2ZRXzF0UmswUmVIT3NZMk9JWHYtOXlQS0NKcWVlOXNJYVgyYnA3b3NOUmRGY0liUWNrR1l6RGx0N2pUWG9PSGY4cm5pNnpuajZzZ0dIVUxlYzYxUmU1Y1pvTHM2dFZiRzZndm0tV0N1S3NFVnpiMHVPVXREWGZBS01JZW9TNkJ0MmM?oc=5",
-   "fuente": "The Economic Times",
-   "fecha": "2026-12-04T13:53:57+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 5.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon Expands Anniversary Collectibles With New December Releases",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd1RXel9wZDl1ZWl1dUUyR2hlQjNiY2QzUV9Jci1leEV1dFYyTV9JZUVTQ3RmZThEdlcwMzRQSmh4WDE4LTRtRHJmUFNUT05qWDBxMXVJMnFYZFVjY01iOENqZFlDVmhaeXNWWWZ4eUtybTVtRHVFQnhkb3IzeGdFQXZLWQ?oc=5",
-   "fuente": "Limapagi",
-   "fecha": "2026-12-04T13:28:10+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 5.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Cartas Pokémon 2026: precio, valor y webs de sobres",
-   "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBveEdIVlhVOTA1YkxtRDdSY2N6ZzhaXzNqXzBZaHg0RlEzd01TeGF5NmlsZ2lma1BtNXcwcU1jZGxzZXdzRzJMY3MyNGFxS3hyRV9Zeg?oc=5",
-   "fuente": "Gamereactor España",
-   "fecha": "2026-12-04T12:06:20+00:00",
-   "categoria": "mercado",
-   "puntuacion": 2.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Valentine’s Day Pokémon TCG Box Preorders Up on TCGplayer",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVQ1bTk0Y0U3R3FwQ3puaWljdHZQel8xbHNfX1NfUFM1WkVBdjh2QVNXc3R2d2g4RGZiU3FVVFp4RTVTYmtYdkZtNUNpODlHTEFBcUtpclk0ck9ub3RpVU5UMEJLSXVMQV8yd1NJajJzVXhzVV9KNHhMb3Fic0J3cFo2ZjNWSGlzNkw5V2hld0NsTjBqSW5mX2dWMTJ2dw?oc=5",
-   "fuente": "Joseph Writer Anderson",
-   "fecha": "2026-12-03T21:50:49+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 5.3,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Earn Rewards During Mega Malamar’s Battle Marathon in Pokémon TCG Live",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGxSSkpHUXdlbHhUeS1YMURXZng5MW9QZUl6UFphdS1KT2JaSlhQeDBaQXNFeHA4T2lpdk00MVZWeGxWbGJ2VkRaNHNQMzBHcDVTc3Q0ZFJ4T2MtTjNZcEk1R1U2dE9DbmVOaFBHVmRkdkxYQi1IMTZGcUpDLWtySkk0WUdreGljWmJSb0UxVTZTLXdRdU8zaWZyNU00SWFsOHlF?oc=5",
-   "fuente": "Pokemon.com",
-   "fecha": "2026-12-03T17:07:01+00:00",
-   "categoria": "general",
-   "puntuacion": 4.2,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "The Pokémon TCG 30th Celebration Poster Collection is only $39.97 at Amazon (but there's a catch)",
-   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBUmc2amRIUU5OUkhVVmdUekFEZGIwTzV2SkFiVnd6X3NyR1ptU3ZTVWRVZ1BjeXlsS0syQWRPSzFpS0FHQl81REZ4X2FKNFhLZHlHTlBpXzFzbkRFTll3dW92a0xCbEZsTjRhRm9TbGNkYXY4dE5SaUt4cVFoZ0U?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-02T16:01:50+00:00",
-   "categoria": "general",
-   "puntuacion": 2.1,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Best Buy is selling two Pokémon TCG boxes at their true MSRPs: How it works",
-   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mc0c4bUlmMWxnQnlJbnhTdWlCR1dWRTJWODBNYnpPWWxDWnRmSWYtNUUtSlZvTWR0MFhhMW5nWEJXUWJ6Q3BIUGVrQ1E1ajlGYTlfYTlNYVpGcGxveWFkUTBIVTBac3JLbm5naXpaYjl5YzhYbFJUNzJWeDQ?oc=5",
-   "fuente": "Mashable",
-   "fecha": "2026-12-02T08:00:00+00:00",
-   "categoria": "general",
-   "puntuacion": 2.1,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon TCG Pocket: Legend of the Silver Ocean Expansion Coming Soon",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORmc0ZmJyRmw4Q1ZDRjVkLVJZbE5vUVdvbzI4cmdGWmh0SjBKdFJfSWJLOFN0aGplSDZMYlB0SEdqSEJWY0ZHMXlILW53bGhKQUhqN3Y3aHV3RjZxdjJyRXUwZWcxMGtJaHFmdXNJaGF1RzFoSFdHWV9pNk9CTDhuV0RiOGV4NzhyenlGNHFvLTRxaWtUWVBKWU1femJMTXIt?oc=5",
-   "fuente": "Pokemon.com",
-   "fecha": "2026-12-02T08:00:00+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 12.1,
-   "destacada": true,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokemon TCG Pocket – Every Card Confirmed for Legend of the Silver Ocean Set",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHpmdkhfYm9PX2M5TlVhbnY2bUpyYWtKdTEtdW0xcURFeWIxbHJXNEtKaW5TVzE2YnVLUU5ZRWdSMWlLZVNHTTRFVVZMeDRlR0ZGaXgwQXBjYlhSSnhyVWRwVDNlTG1aUUJjS2pnUEpiaS1oWGhZbnNJdDdqbm5XOGY3dkpoSUplencwTE92UlFvN3M1dF94bUpwVzNTRThLQnZLRWhheUJRYnM?oc=5",
-   "fuente": "VICE",
-   "fecha": "2026-12-02T08:00:00+00:00",
-   "categoria": "general",
-   "puntuacion": 4.1,
-   "destacada": false,
-   "dominio": "",
-   "imagen": ""
-  },
-  {
-   "titulo": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNVVYZVJIc2xraWFRMFotY2EtTWpjYS1YUGo4YUFFeHQ0ZDNISm1NWjlORVV4VEl0X09JWVVGZVBFLURrZFBFS0VBUzVXMWhnQVNockpmcEdWZFdlSzgxOXJ2TDFEVG1LT3o0VTZZSFpUTi1CVVk2WS0wdnVxa1hndTlicTZYUGZyalBr?oc=5",
-   "fuente": "Polygon.com",
-   "fecha": "2026-12-02T08:00:00+00:00",
-   "categoria": "lanzamiento",
-   "puntuacion": 14.1,
-   "destacada": true,
    "dominio": "",
    "imagen": ""
   }
