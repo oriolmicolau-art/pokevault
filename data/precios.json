@@ -1,149 +1,149 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": {
   "umb-vmax-psa10": {
-   "raw": 2037.14,
+   "raw": 1925.12,
    "campo": "trend",
    "card": "swsh7-215",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "pikachu-felt-cgc10": {
-   "raw": 450.5,
+   "raw": 476.09,
    "campo": "trend",
    "card": "svp-085",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "charizard-base-bgs9": {
-   "raw": 235.82,
+   "raw": 242.99,
    "campo": "trend",
    "card": "base1-4",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "mew-151-psa10": {
-   "raw": 599.66,
+   "raw": 564.4,
    "campo": "trend",
    "card": "sv04.5-232",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "charizard-151-psa10": {
-   "raw": 308.05,
+   "raw": 311.46,
    "campo": "trend",
    "card": "sv03.5-199",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "lugia-v-psa10": {
-   "raw": 477.76,
+   "raw": 506.58,
    "campo": "trend",
    "card": "swsh12-186",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "umbreon-prismatic-psa10": {
    "raw": 1117.94,
    "campo": "trend",
    "card": "sv08.5-161",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "rayquaza-vmax-psa10": {
    "raw": 817.11,
    "campo": "trend",
    "card": "swsh7-218",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "blastoise-base-psa9": {
-   "raw": 116.11,
+   "raw": 136.31,
    "campo": "trend",
    "card": "base1-2",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "venusaur-base-cgc9": {
-   "raw": 104.2,
+   "raw": 122.86,
    "campo": "trend",
    "card": "base1-15",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "charizard-151-sir": {
-   "raw": 308.05,
+   "raw": 311.46,
    "campo": "trend",
    "card": "sv03.5-199",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "umbreon-prismatic-sir": {
    "raw": 1117.94,
    "campo": "trend",
    "card": "sv08.5-161",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "pikachu-surging-sir": {
-   "raw": 209.33,
+   "raw": 199.86,
    "campo": "trend",
    "card": "sv08-238",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "giratina-v-single": {
-   "raw": 688.62,
+   "raw": 887.41,
    "campo": "trend",
    "card": "swsh11-186",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "greninja-ex-single": {
-   "raw": 162.16,
+   "raw": 185.66,
    "campo": "trend",
    "card": "sv06-214",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "gengar-vmax-single": {
-   "raw": 571.65,
+   "raw": 491.0,
    "campo": "trend",
    "card": "swsh8-271",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "rayquaza-vmax-single": {
    "raw": 817.11,
    "campo": "trend",
    "card": "swsh7-218",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "latias-latios-gx": {
    "raw": 854.91,
    "campo": "trend",
    "card": "sm9-170",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "magikarp-paldea-ir": {
-   "raw": 172.5,
+   "raw": 512.79,
    "campo": "trend",
    "card": "sv02-203",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "charizard-base-single": {
-   "raw": 235.82,
+   "raw": 242.99,
    "campo": "trend",
    "card": "base1-4",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "slab-pikachu-van-gogh-psa10": {
-   "raw": 450.5,
+   "raw": 476.09,
    "campo": "trend",
    "card": "svp-085",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "slab-giratina-v-psa10": {
-   "raw": 688.62,
+   "raw": 887.41,
    "campo": "trend",
    "card": "swsh11-186",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "slab-lugia-v-cgc10": {
-   "raw": 477.76,
+   "raw": 506.58,
    "campo": "trend",
    "card": "swsh12-186",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   },
   "mew-ex-paldean-fates-sir": {
-   "raw": 599.66,
+   "raw": 564.4,
    "campo": "trend",
    "card": "sv04.5-232",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-12"
   }
  }
 }
